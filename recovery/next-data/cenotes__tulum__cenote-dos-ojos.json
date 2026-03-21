@@ -1,0 +1,1218 @@
+{
+  "props": {
+    "pageProps": {
+      "preview": false,
+      "post": {
+        "title": "Cenote dos ojos: Cenote chido en Tulum👀",
+        "excerpt": "<p>El cenote dos ojos es uno de los principales atractivo de Yucatán. En especial para quienes aman el buceo. La luz y los colores que se logran apreciar desde la profundidad es incomparable. Su nombre se debe, a un pasaje submarino que 400 metros que une a dos cenotes. Este pasaje se asemeja a las [&hellip;]</p>\n",
+        "slug": "cenote-dos-ojos",
+        "date": "2022-10-18T17:03:55",
+        "featuredImage": {
+          "node": {
+            "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/cenote-en-playa-del-carmen-2022-03-13-18-42-32-utc-1.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+          }
+        },
+        "seo": {
+          "opengraphModifiedTime": "2022-12-11T03:44:16+00:00",
+          "opengraphPublishedTime": "2022-10-18T17:03:55+00:00",
+          "opengraphPublisher": "https://www.facebook.com/profile.php?id=100087046899240",
+          "opengraphTitle": "Cenote dos ojos: Cenote chido en Tulum👀",
+          "opengraphSiteName": "amd",
+          "opengraphType": "article",
+          "opengraphUrl": "https://andormeda.online/index.php/2022/10/18/cenote-dos-ojos/",
+          "readingTime": 4,
+          "metaDesc": "¿Qué hacer en el cenote dos ojos en Tulum? Es perfecto por sus aguas cristalinas para el snorkel y el buceo, el cenote con el agua mas azul",
+          "twitterDescription": "Cenote dos ojos en Tulum: Guía completa de cenotes en la Riviera maya en Yucatán Quintana Roo 2023"
+        },
+        "author": {
+          "node": {
+            "name": "Ana Perez Lopez",
+            "firstName": "Ana",
+            "lastName": "Perez Lopez",
+            "databaseId": 3,
+            "email": null,
+            "seo": {
+              "social": {
+                "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                "instagram": "https://www.instagram.com/ana_lopez8827/",
+                "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                "twitter": "ana_lopez8827"
+              }
+            },
+            "avatar": {
+              "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+            },
+            "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!"
+          }
+        },
+        "categories": {
+          "edges": [
+            {
+              "node": {
+                "name": "belleza",
+                "parentId": null,
+                "slug": "belleza",
+                "description": null,
+                "categoryId": 2,
+                "isTermNode": true,
+                "isRestricted": false,
+                "termGroupId": null,
+                "termTaxonomyId": 2,
+                "uri": "/index.php/category/belleza/",
+                "id": "dGVybToy",
+                "isContentNode": false,
+                "parent": null
+              },
+              "isPrimary": true,
+              "cursor": "YXJyYXljb25uZWN0aW9uOjI="
+            },
+            {
+              "node": {
+                "name": "cenotes",
+                "parentId": "dGVybTo2",
+                "slug": "cenotes",
+                "description": null,
+                "categoryId": 7,
+                "isTermNode": true,
+                "isRestricted": false,
+                "termGroupId": null,
+                "termTaxonomyId": 7,
+                "uri": "/index.php/category/rincones/cenotes/",
+                "id": "dGVybTo3",
+                "isContentNode": false,
+                "parent": {
+                  "node": {
+                    "name": "rincones"
+                  }
+                }
+              },
+              "isPrimary": false,
+              "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+            },
+            {
+              "node": {
+                "name": "rincones",
+                "parentId": null,
+                "slug": "rincones",
+                "description": null,
+                "categoryId": 6,
+                "isTermNode": true,
+                "isRestricted": false,
+                "termGroupId": null,
+                "termTaxonomyId": 6,
+                "uri": "/index.php/category/rincones/",
+                "id": "dGVybTo2",
+                "isContentNode": false,
+                "parent": null
+              },
+              "isPrimary": false,
+              "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+            },
+            {
+              "node": {
+                "name": "tulum",
+                "parentId": "dGVybTo3",
+                "slug": "tulum",
+                "description": null,
+                "categoryId": 11,
+                "isTermNode": true,
+                "isRestricted": false,
+                "termGroupId": null,
+                "termTaxonomyId": 11,
+                "uri": "/index.php/category/rincones/cenotes/tulum/",
+                "id": "dGVybToxMQ==",
+                "isContentNode": false,
+                "parent": {
+                  "node": {
+                    "name": "cenotes"
+                  }
+                }
+              },
+              "isPrimary": false,
+              "cursor": "YXJyYXljb25uZWN0aW9uOjEx"
+            }
+          ]
+        },
+        "tags": {
+          "edges": []
+        },
+        "content": "\n<p>El cenote dos ojos es uno de los principales atractivo de Yucatán. En especial para quienes aman el buceo. La luz y los colores que se logran apreciar desde la profundidad es incomparable. Su nombre se debe, a un pasaje submarino que 400 metros que une a dos cenotes. Este pasaje se asemeja a las cuencas de los ojos.</p>\n\n\n\n<p>Si quieres conocer más en esta guía completa del parque dos ojos en la Riviera maya, solo quédate y descúbrelo a continuación.</p>\n\n\n\n<h2 id=\"h-donde-queda-ubicado-el-parque-dos-ojos-ir-al-cenote-dos-ojos\">¿Dónde queda ubicado el parque dos ojos? &#8211; Ir al cenote dos ojos</h2>\n\n\n\n<p>Este cenote está ubicado en la carretera entre Playa del Carmen y Tulum, a 5 minutos en coche desde el parque Xel-Ha y a 10 minutos desde la carretera 307.</p>\n\n\n\n<h2 id=\"h-como-llegar-al-cenote-dos-ojos-cenotes-de-la-riviera-maya\">Cómo llegar al cenote dos ojos : Cenotes de la riviera maya</h2>\n\n\n\n<p>Si quieres ir a la caverna por tu cuenta, hay 2 rutas que te podemos recomendar llegar al cenote:</p>\n\n\n\n<ul>\n<li>Si vas en coche te tomará 20 minutos para llegar desde Tulum o 40 minutos si te encuentras en Playa del Carmen, agarrando la carretera federal 307,</li>\n\n\n\n<li>En transporte público solo debes decirle conductor que te deje en el cenote 2 ojos, no te preocupes porque entre Tulum-Playa del Carmen abunda el transporte.</li>\n</ul>\n\n\n\n<div class=\"wp-block-webfactory-map\"><div class=\"wp-block-webfactory-map\"><iframe loading=\"lazy\" width=\"100%\" height=\"766px\" src=\"https://www.google.com/maps/embed/v1/place?q=cenote%20dos%20ojos&amp;maptype=roadmap&amp;zoom=10&amp;key=AIzaSyAjyDspiPfzEfjRSS5fQzm-3jHFjHxeXB4\" frameborder=\"0\"></iframe></div></div>\n\n\n\n<h2 id=\"h-cenote-dos-ojos-precio-tour-snorkel-y-nadar-en-el-cenote\">Cenote dos ojos precio: Tour snorkel y nadar en el cenote</h2>\n\n\n\n<p>El costo de la entrada al cenote dos ojos es de 350 pesos mexicanos MXN, pero si deseas acceder al tour de snorkel el costo total sería de 700 peso MXN, cabe destacar que el primer precio ya incluye el chaleco salvavidas.</p>\n\n\n\n<h2 id=\"h-que-ver-y-hacer-en-el-cenote-dos-ojos-bellezas-naturales-cerca-de-tulum\">¿Qué ver y hacer en el cenote dos ojos? &#8211; Bellezas naturales cerca de Tulum</h2>\n\n\n\n<p>Las actividades principales para realizar en el cenote dos ojos son el buceo y el snorkel, pero este lugar es apto para todo público, puedes realizar un picnic con tus hijos, juegos de campo o simplemente disfrutar de la naturaleza.</p>\n\n\n\n<h2 id=\"h-bucear-en-el-cenote-dos-ojos-estalactitas-y-estalagmitas\">Bucear en el cenote dos ojos: Estalactitas y estalagmitas</h2>\n\n\n\n<p>Existen dos rutas para hacer buceo o snorkel en el cenote 2 ojos:</p>\n\n\n\n<ul>\n<li>La cueva de los murciélagos: La más corta de las rutas pero notarás la diferencia, con pasajes de muy poca luz y muy angosto debes tener mucha experiencia con la flotabilidad si quieres recórrela.</li>\n\n\n\n<li>Barbie: Una ruta muy diversa con estalactitas, estalagmitas y fósiles, para esta no necesitar un nivel avanzado de buceo.</li>\n</ul>\n\n\n\n<h2 id=\"h-mejor-momento-para-visitar-el-cenote-las-cavernas-subterraneas\">Mejor momento para visitar el cenote: Las cavernas subterráneas</h2>\n\n\n\n<p>Este es uno de los cenotes en Tulum más visitados. Según nuestra experiencia el mejor momento para visitar el cenote es durante la mañana 9:30. Si quieres bañarte tranquilo, o bucear en la cueva a su profundidad máxima, esa es la mejor opción. Aunque, si no quieres levantarte tan temprano, otra opción es entre la 15h y 16h.</p>\n\n\n\n<figure class=\"wp-block-image size-large\"><img decoding=\"async\" width=\"768\" height=\"1024\" src=\"https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/cenote-tulum-2022-01-19-23-56-57-utc-1-768x1024.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1\" alt=\"cenote dos ojos\" class=\"wp-image-281\" srcset=\"https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/cenote-tulum-2022-01-19-23-56-57-utc-1-768x1024.jpg?strip=all&amp;lossy=1&amp;quality=60&amp;webp=60&amp;avif=40&amp;sharp=1&amp;ssl=1 768w, https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/cenote-tulum-2022-01-19-23-56-57-utc-1-225x300.jpg?strip=all&amp;lossy=1&amp;quality=60&amp;webp=60&amp;avif=40&amp;sharp=1&amp;ssl=1 225w, https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/cenote-tulum-2022-01-19-23-56-57-utc-1-1152x1536.jpg?strip=all&amp;lossy=1&amp;quality=60&amp;webp=60&amp;avif=40&amp;sharp=1&amp;ssl=1 1152w, https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/cenote-tulum-2022-01-19-23-56-57-utc-1.jpg?strip=all&amp;lossy=1&amp;quality=60&amp;webp=60&amp;avif=40&amp;sharp=1&amp;ssl=1 450w, https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/cenote-tulum-2022-01-19-23-56-57-utc-1.jpg?strip=all&amp;lossy=1&amp;quality=60&amp;webp=60&amp;avif=40&amp;sharp=1&amp;zoom=0.2&amp;resize=768%2C1024&amp;ssl=1 153w, https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/cenote-tulum-2022-01-19-23-56-57-utc-1.jpg?strip=all&amp;lossy=1&amp;quality=60&amp;webp=60&amp;avif=40&amp;sharp=1&amp;zoom=0.4&amp;resize=768%2C1024&amp;ssl=1 307w\" sizes=\"(max-width: 768px) 100vw, 768px\" /><figcaption class=\"wp-element-caption\">cenote dos ojos</figcaption></figure>\n\n\n\n<h2 id=\"h-que-equipo-llevar-a-los-cenotes-en-tulum\">¿Qué equipo llevar a los cenotes en Tulum?</h2>\n\n\n\n<p>Queremos que disfrutes el cenote dos ojos Tulum al máximo. No te puede faltar nada de las siguientes cosa:</p>\n\n\n\n<ul>\n<li>Repelente</li>\n\n\n\n<li>Protector solar</li>\n\n\n\n<li>Dinero en efectivo</li>\n\n\n\n<li>Juego de esnórquel</li>\n\n\n\n<li>Toallas</li>\n</ul>\n\n\n\n<h2 id=\"h-por-que-visitar-el-cenote-dos-ojos-con-ninos\">¿Por que visitar el cenote dos ojos con niños?</h2>\n\n\n\n<p>Podríamos decir que es el cenote ideal para visitarlo con niños cerca de Tulum. Hay suficiente espacio y bellezas naturales como para disfrutar fuera del agua. Por otra parte, el agua es cristalina. La luz natural y entorno nos hace alejarnos de los problemas de la ciudad. No te arrepentirás de venir.</p>\n\n\n\n<h2 id=\"h-donde-dormir-en-tulum-cerca-del-cenote-2-ojos\">Dónde dormir en Tulum cerca del cenote 2 ojos</h2>\n\n\n\n<p>Si no quieres realizar un largo viaje de regreso y tu presupuesto te alcanza para ir a un hotel. Aquí te dejamos algunas opciones que te pueden interesar para tu viaje:</p>\n\n\n\n<ul>\n<li>Diamante K: Desde 104 Euros por noche</li>\n\n\n\n<li>Habitas Tulum: Desde 240 euros por noche</li>\n\n\n\n<li>Kanan Tulum: Desde 350 euros la noche</li>\n</ul>\n\n\n\n<h2 id=\"h-alquilar-un-coche-en-tulum\">Alquilar un coche en Tulum</h2>\n\n\n\n<p>Si no quieres visitar el cenote en tu propio coche o en transporte público. Alquilar un coche siempre será una buena opción, eso , si te lo puedes permitir. Generalmente recomendamos a nuestros lectores utilizar el servicio que mas confianza les genere. Pero si necesitan nuestra recomendación, esta es, RentalCars por la cancelacion gratuita que tiene.</p>\n\n\n\n<figure class=\"wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio\"><div class=\"wp-block-embed__wrapper\">\n<iframe loading=\"lazy\" title=\"Cenote Dos Ojos ¿Como llegar? ¿Cuanto cuesta? | Cancún para gente común\" width=\"500\" height=\"281\" src=\"https://www.youtube.com/embed/pWbNZEFfSyg?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>\n</div></figure>\n\n\n\n<h2 id=\"h-conclusion\">Conclusión</h2>\n\n\n\n<p>Ir al cenote dos ojos será unas de las mejores experiencias de este 2023. Ya se para hacer snorkel o buceo. Este sistema de cuevas y formaciones rocosas son lo suficientemente interesantes para salir de rutina. Espero que tu aventura por este cenote sea más sorprendente de lo que imaginas, nos vemos en un próximo <a href=\"https://rinconesmexicanos.mx/cenotes/yucatan\">artículo</a>, ¡Hasta pronto!</p>\n"
+      },
+      "posts": {
+        "edges": [
+          {
+            "node": {
+              "title": "Cenote Taak Bi Ha o Cenote Tak Be Ha | Cenotes en Tulum Yucatán",
+              "excerpt": "<p>El cenote Tak Ha en Tulum es uno de los parques naturales más amados de la provincia. Se trata de un gran estanque de agua cristalina, pura y bien cuidada, considerado un espacio sagrado para la comunidad que allí habitaba. En maya recibe el nombre “cenote Tak Be Ha” que significa “agua oculta”. Este nombre [&hellip;]</p>\n",
+              "slug": "cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+              "date": "2022-12-14T21:56:54",
+              "featuredImage": {
+                "node": {
+                  "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/Cenote-CORAZON-2.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+                }
+              },
+              "seo": {
+                "opengraphModifiedTime": "2023-01-04T23:49:25+00:00",
+                "opengraphPublishedTime": "2022-12-14T21:56:54+00:00",
+                "opengraphPublisher": "https://www.facebook.com/profile.php?id=100087046899240",
+                "opengraphTitle": "Cenote Taak Bi Ha o Cenote Tak Be Ha | Cenotes en Tulum Yucatán",
+                "opengraphSiteName": "amd",
+                "opengraphType": "article",
+                "opengraphUrl": "https://andormeda.online/index.php/2022/12/14/cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan/",
+                "readingTime": 6,
+                "metaDesc": "En Riviera Maya, el cenote Taak Bi Ha es el mismo cenote que Tak Be Ha. Haz una visita al cenote Tak Be cerca de Parque de Dos Ojos.",
+                "twitterDescription": ""
+              },
+              "author": {
+                "node": {
+                  "name": "Sebastian Angel Alejandro",
+                  "firstName": "Sebastian",
+                  "lastName": "Angel Alejandro",
+                  "databaseId": 2,
+                  "email": null,
+                  "seo": {
+                    "social": {
+                      "facebook": "https://www.facebook.com/profile.php?id=100088101817989&mibextid=LQQJ4d",
+                      "instagram": "https://www.instagram.com/seb.astian8823/",
+                      "linkedIn": "sebastianangelalejandro@rinconesmexicanos.mx",
+                      "twitter": "seb.astian8823"
+                    }
+                  },
+                  "avatar": {
+                    "url": "https://andormeda.online/wp-content/uploads/2022/10/Sebastian.png"
+                  },
+                  "description": "Soy un escritor e historiador independiente, originario de México. Licenciado en cine por la escuela de cine de la UNAM. He estado viviendo en Europa durante los últimos 10 años y he estado escribiendo sobre viajes e historia para varias publicaciones. \r\n\r\nActualmente estoy trabajando en un libro sobre la historia del cine mexicano. Lo compagino colaborando como escritor en diferentes blogs sobre cine, cultura y viajes."
+                }
+              },
+              "categories": {
+                "edges": [
+                  {
+                    "node": {
+                      "name": "cenotes",
+                      "parentId": "dGVybTo2",
+                      "slug": "cenotes",
+                      "description": null,
+                      "categoryId": 7,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 7,
+                      "uri": "/index.php/category/rincones/cenotes/",
+                      "id": "dGVybTo3",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "rincones"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                  },
+                  {
+                    "node": {
+                      "name": "rincones",
+                      "parentId": null,
+                      "slug": "rincones",
+                      "description": null,
+                      "categoryId": 6,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 6,
+                      "uri": "/index.php/category/rincones/",
+                      "id": "dGVybTo2",
+                      "isContentNode": false,
+                      "parent": null
+                    },
+                    "isPrimary": true,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                  },
+                  {
+                    "node": {
+                      "name": "tulum",
+                      "parentId": "dGVybTo3",
+                      "slug": "tulum",
+                      "description": null,
+                      "categoryId": 11,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 11,
+                      "uri": "/index.php/category/rincones/cenotes/tulum/",
+                      "id": "dGVybToxMQ==",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "cenotes"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjEx"
+                  }
+                ]
+              },
+              "tags": {
+                "edges": []
+              }
+            }
+          },
+          {
+            "node": {
+              "title": "Cenote Yaax ha: Una adventura en Tixkokob-Yucatán.",
+              "excerpt": "<p>El cenote Yaax-ha (nombre Maya que significa “verde”) en Yucatán es uno de los más populares. Se trata de un pozo natural con un agujero en el centro superior de su estructura. Está ubicado cerca del municipio de Abalá en México. A lo largo de este espacio natural la profundidad de sus aguas aumenta. Al [&hellip;]</p>\n",
+              "slug": "cenote-yaax-ha",
+              "date": "2022-12-11T00:00:00",
+              "featuredImage": {
+                "node": {
+                  "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/3-1.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+                }
+              },
+              "seo": {
+                "opengraphModifiedTime": "2022-12-11T21:59:28+00:00",
+                "opengraphPublishedTime": "2022-12-11T00:00:00+00:00",
+                "opengraphPublisher": "https://www.facebook.com/profile.php?id=100087046899240",
+                "opengraphTitle": "Cenote Yaax ha: Una adventura en Tixkokob-Yucatán.",
+                "opengraphSiteName": "amd",
+                "opengraphType": "article",
+                "opengraphUrl": "https://andormeda.online/index.php/2022/12/11/cenote-yaax-ha/",
+                "readingTime": 5,
+                "metaDesc": "En la cultura maya el nombre del cenote Yaax Ha significa \"verde\". Una de las mejores atracciones turísticas. Cenote yaax-ha.",
+                "twitterDescription": "Ubicación del cenote Yax Kin camping en Tulum: Un majestuoso paraíso mexicano"
+              },
+              "author": {
+                "node": {
+                  "name": "Ana Perez Lopez",
+                  "firstName": "Ana",
+                  "lastName": "Perez Lopez",
+                  "databaseId": 3,
+                  "email": null,
+                  "seo": {
+                    "social": {
+                      "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                      "instagram": "https://www.instagram.com/ana_lopez8827/",
+                      "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                      "twitter": "ana_lopez8827"
+                    }
+                  },
+                  "avatar": {
+                    "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                  },
+                  "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!"
+                }
+              },
+              "categories": {
+                "edges": [
+                  {
+                    "node": {
+                      "name": "cenotes",
+                      "parentId": "dGVybTo2",
+                      "slug": "cenotes",
+                      "description": null,
+                      "categoryId": 7,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 7,
+                      "uri": "/index.php/category/rincones/cenotes/",
+                      "id": "dGVybTo3",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "rincones"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                  },
+                  {
+                    "node": {
+                      "name": "rincones",
+                      "parentId": null,
+                      "slug": "rincones",
+                      "description": null,
+                      "categoryId": 6,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 6,
+                      "uri": "/index.php/category/rincones/",
+                      "id": "dGVybTo2",
+                      "isContentNode": false,
+                      "parent": null
+                    },
+                    "isPrimary": true,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                  },
+                  {
+                    "node": {
+                      "name": "yucatan",
+                      "parentId": "dGVybTo3",
+                      "slug": "yucatan",
+                      "description": null,
+                      "categoryId": 9,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 9,
+                      "uri": "/index.php/category/rincones/cenotes/yucatan/",
+                      "id": "dGVybTo5",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "cenotes"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjk="
+                  }
+                ]
+              },
+              "tags": {
+                "edges": []
+              }
+            }
+          },
+          {
+            "node": {
+              "title": "Cenote Zacil Ha: Paraíso natural en Tulum | Guia de visita 2023",
+              "excerpt": "<p>Cenote Zacil Ha (Cenote Zazil Ha en maya) ubicado en Tulum es una piscina natural con aguas cristalinas de color verde esmeralda. Este es un destino perfecto si te alojas en Tulum o visitas Cobá. Cenote zacil ha precio, aqui tienes todos los detalles que necestias sabe. Se trata de un cenote abierto poco frecuentado [&hellip;]</p>\n",
+              "slug": "cenote-zacil-ha",
+              "date": "2022-12-09T00:00:00",
+              "featuredImage": {
+                "node": {
+                  "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/2.png?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+                }
+              },
+              "seo": {
+                "opengraphModifiedTime": "2022-12-11T21:59:35+00:00",
+                "opengraphPublishedTime": "2022-12-09T00:00:00+00:00",
+                "opengraphPublisher": "https://www.facebook.com/profile.php?id=100087046899240",
+                "opengraphTitle": "Cenote Zacil Ha: Paraíso natural en Tulum | Guia de visita 2023",
+                "opengraphSiteName": "amd",
+                "opengraphType": "article",
+                "opengraphUrl": "https://andormeda.online/index.php/2022/12/09/cenote-zacil-ha/",
+                "readingTime": 5,
+                "metaDesc": "Toda la información del Cenote Zacil Ha. Horario, cenote zacil ha precio. El lugar ideal para nadar y compartir en familia.",
+                "twitterDescription": "Cenote Zacil Ha en Tulum 2022: Ubicación, actividades y todas las maravillas que ofrece el cenote Zacil-ha"
+              },
+              "author": {
+                "node": {
+                  "name": "Ana Perez Lopez",
+                  "firstName": "Ana",
+                  "lastName": "Perez Lopez",
+                  "databaseId": 3,
+                  "email": null,
+                  "seo": {
+                    "social": {
+                      "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                      "instagram": "https://www.instagram.com/ana_lopez8827/",
+                      "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                      "twitter": "ana_lopez8827"
+                    }
+                  },
+                  "avatar": {
+                    "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                  },
+                  "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!"
+                }
+              },
+              "categories": {
+                "edges": [
+                  {
+                    "node": {
+                      "name": "cenotes",
+                      "parentId": "dGVybTo2",
+                      "slug": "cenotes",
+                      "description": null,
+                      "categoryId": 7,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 7,
+                      "uri": "/index.php/category/rincones/cenotes/",
+                      "id": "dGVybTo3",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "rincones"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                  },
+                  {
+                    "node": {
+                      "name": "rincones",
+                      "parentId": null,
+                      "slug": "rincones",
+                      "description": null,
+                      "categoryId": 6,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 6,
+                      "uri": "/index.php/category/rincones/",
+                      "id": "dGVybTo2",
+                      "isContentNode": false,
+                      "parent": null
+                    },
+                    "isPrimary": true,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                  },
+                  {
+                    "node": {
+                      "name": "tulum",
+                      "parentId": "dGVybTo3",
+                      "slug": "tulum",
+                      "description": null,
+                      "categoryId": 11,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 11,
+                      "uri": "/index.php/category/rincones/cenotes/tulum/",
+                      "id": "dGVybToxMQ==",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "cenotes"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjEx"
+                  }
+                ]
+              },
+              "tags": {
+                "edges": []
+              }
+            }
+          },
+          {
+            "node": {
+              "title": "Cenote Yax Kin: Un espacio único en Tulum | Yax kin Camping",
+              "excerpt": "<p>El Cenote Yax Kin es un lugar mágico donde es posible relajarse con la familia o amigos en Tulum. Entre los diversos cenotes presentes en la localidad este es uno de los favoritos de los turistas. Esto gracias a que hay escasa presencia de gente. Pues Yax Kin lleva poco tiempo abierto al público. Este [&hellip;]</p>\n",
+              "slug": "cenote-yax-kin",
+              "date": "2022-12-03T10:18:59",
+              "featuredImage": {
+                "node": {
+                  "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/Cenote-Zacil-Ha-2.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+                }
+              },
+              "seo": {
+                "opengraphModifiedTime": "2022-12-04T15:47:05+00:00",
+                "opengraphPublishedTime": "2022-12-03T10:18:59+00:00",
+                "opengraphPublisher": "https://www.facebook.com/profile.php?id=100087046899240",
+                "opengraphTitle": "Cenote Yax Kin: Un espacio único en Tulum | Yax kin Camping",
+                "opengraphSiteName": "amd",
+                "opengraphType": "article",
+                "opengraphUrl": "https://andormeda.online/index.php/2022/12/03/cenote-yax-kin/",
+                "readingTime": 5,
+                "metaDesc": "Acampar al aire libre en la flora y fauna del Cenote Yax Kin Tulum es maravilloso. Puedes disfrutar de aguas cristalinas en yaxkin.",
+                "twitterDescription": "Ubicación del cenote Yax Kin camping en Tulum: Un majestuoso paraíso mexicano"
+              },
+              "author": {
+                "node": {
+                  "name": "Ana Perez Lopez",
+                  "firstName": "Ana",
+                  "lastName": "Perez Lopez",
+                  "databaseId": 3,
+                  "email": null,
+                  "seo": {
+                    "social": {
+                      "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                      "instagram": "https://www.instagram.com/ana_lopez8827/",
+                      "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                      "twitter": "ana_lopez8827"
+                    }
+                  },
+                  "avatar": {
+                    "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                  },
+                  "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!"
+                }
+              },
+              "categories": {
+                "edges": [
+                  {
+                    "node": {
+                      "name": "cenotes",
+                      "parentId": "dGVybTo2",
+                      "slug": "cenotes",
+                      "description": null,
+                      "categoryId": 7,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 7,
+                      "uri": "/index.php/category/rincones/cenotes/",
+                      "id": "dGVybTo3",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "rincones"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                  },
+                  {
+                    "node": {
+                      "name": "merida",
+                      "parentId": "dGVybTo3",
+                      "slug": "merida",
+                      "description": null,
+                      "categoryId": 8,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 8,
+                      "uri": "/index.php/category/rincones/cenotes/merida/",
+                      "id": "dGVybTo4",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "cenotes"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjg="
+                  },
+                  {
+                    "node": {
+                      "name": "rincones",
+                      "parentId": null,
+                      "slug": "rincones",
+                      "description": null,
+                      "categoryId": 6,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 6,
+                      "uri": "/index.php/category/rincones/",
+                      "id": "dGVybTo2",
+                      "isContentNode": false,
+                      "parent": null
+                    },
+                    "isPrimary": true,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                  }
+                ]
+              },
+              "tags": {
+                "edges": []
+              }
+            }
+          },
+          {
+            "node": {
+              "title": "Cenote manatí o casa cenote de Tulum: Cómo llegar, nadar y bucear.",
+              "excerpt": "<p>Cenote Manati, es un cenote de Tulum muy popular debido a su agua dulce de manantial con apariencia cristalina, donde los buzos pueden experimentar una haloclina increíble. Las aguas de este son de fácil acceso. Además de solo tener 6 metros de profundidad. Si quieres conocer todos los aspectos relacionados con este lugar, estás en [&hellip;]</p>\n",
+              "slug": "cenote-manati",
+              "date": "2022-12-02T00:00:00",
+              "featuredImage": {
+                "node": {
+                  "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/Cenote-Zacil-Ha.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+                }
+              },
+              "seo": {
+                "opengraphModifiedTime": "2022-12-10T16:46:12+00:00",
+                "opengraphPublishedTime": "2022-12-02T00:00:00+00:00",
+                "opengraphPublisher": "https://www.facebook.com/profile.php?id=100087046899240",
+                "opengraphTitle": "Cenote manatí o casa cenote de Tulum: Cómo llegar, nadar y bucear.",
+                "opengraphSiteName": "amd",
+                "opengraphType": "article",
+                "opengraphUrl": "https://andormeda.online/index.php/2022/12/02/cenote-manati/",
+                "readingTime": 5,
+                "metaDesc": "Cenote manatí o casa cenote en Tulum. Los mejores cenotes para snorkel cerca de Tulum. El Cenote manati uno de los mejores de Riviera Maya.",
+                "twitterDescription": ""
+              },
+              "author": {
+                "node": {
+                  "name": "Ana Perez Lopez",
+                  "firstName": "Ana",
+                  "lastName": "Perez Lopez",
+                  "databaseId": 3,
+                  "email": null,
+                  "seo": {
+                    "social": {
+                      "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                      "instagram": "https://www.instagram.com/ana_lopez8827/",
+                      "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                      "twitter": "ana_lopez8827"
+                    }
+                  },
+                  "avatar": {
+                    "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                  },
+                  "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!"
+                }
+              },
+              "categories": {
+                "edges": [
+                  {
+                    "node": {
+                      "name": "cenotes",
+                      "parentId": "dGVybTo2",
+                      "slug": "cenotes",
+                      "description": null,
+                      "categoryId": 7,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 7,
+                      "uri": "/index.php/category/rincones/cenotes/",
+                      "id": "dGVybTo3",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "rincones"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                  },
+                  {
+                    "node": {
+                      "name": "rincones",
+                      "parentId": null,
+                      "slug": "rincones",
+                      "description": null,
+                      "categoryId": 6,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 6,
+                      "uri": "/index.php/category/rincones/",
+                      "id": "dGVybTo2",
+                      "isContentNode": false,
+                      "parent": null
+                    },
+                    "isPrimary": true,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                  },
+                  {
+                    "node": {
+                      "name": "tulum",
+                      "parentId": "dGVybTo3",
+                      "slug": "tulum",
+                      "description": null,
+                      "categoryId": 11,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 11,
+                      "uri": "/index.php/category/rincones/cenotes/tulum/",
+                      "id": "dGVybToxMQ==",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "cenotes"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjEx"
+                  }
+                ]
+              },
+              "tags": {
+                "edges": []
+              }
+            }
+          },
+          {
+            "node": {
+              "title": "Cenote Choo Ha Cobá 2023: Todo lo que debes saber para visitarlo",
+              "excerpt": "<p>Si quieres visitar un cenote, tal vez debas comenzar por este. El cenote Choo Ha forma parte de una serie de tres cenotes situados cerca de las antiguas ruinas mayas de Cobá. En conjunto con el cenote Tamcach Ha y el Multum Ha. Es otro de los paraísos subterráneos cerca de Tulum que no puedes [&hellip;]</p>\n",
+              "slug": "cenote-choo-ha",
+              "date": "2022-11-30T13:08:44",
+              "featuredImage": {
+                "node": {
+                  "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/1-1.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+                }
+              },
+              "seo": {
+                "opengraphModifiedTime": "2022-12-05T18:42:42+00:00",
+                "opengraphPublishedTime": "2022-11-30T13:08:44+00:00",
+                "opengraphPublisher": "https://www.facebook.com/profile.php?id=100087046899240",
+                "opengraphTitle": "Cenote Choo Ha Cobá 2023: Todo lo que debes saber para visitarlo",
+                "opengraphSiteName": "amd",
+                "opengraphType": "article",
+                "opengraphUrl": "https://andormeda.online/index.php/2022/11/30/cenote-choo-ha/",
+                "readingTime": 6,
+                "metaDesc": "El Cenote Choo Ha es una de las principales maravillas naturales en Cobá. Conoce la Puerta del Inframundo de los cenotes.",
+                "twitterDescription": ""
+              },
+              "author": {
+                "node": {
+                  "name": "Sebastian Angel Alejandro",
+                  "firstName": "Sebastian",
+                  "lastName": "Angel Alejandro",
+                  "databaseId": 2,
+                  "email": null,
+                  "seo": {
+                    "social": {
+                      "facebook": "https://www.facebook.com/profile.php?id=100088101817989&mibextid=LQQJ4d",
+                      "instagram": "https://www.instagram.com/seb.astian8823/",
+                      "linkedIn": "sebastianangelalejandro@rinconesmexicanos.mx",
+                      "twitter": "seb.astian8823"
+                    }
+                  },
+                  "avatar": {
+                    "url": "https://andormeda.online/wp-content/uploads/2022/10/Sebastian.png"
+                  },
+                  "description": "Soy un escritor e historiador independiente, originario de México. Licenciado en cine por la escuela de cine de la UNAM. He estado viviendo en Europa durante los últimos 10 años y he estado escribiendo sobre viajes e historia para varias publicaciones. \r\n\r\nActualmente estoy trabajando en un libro sobre la historia del cine mexicano. Lo compagino colaborando como escritor en diferentes blogs sobre cine, cultura y viajes."
+                }
+              },
+              "categories": {
+                "edges": [
+                  {
+                    "node": {
+                      "name": "cenotes",
+                      "parentId": "dGVybTo2",
+                      "slug": "cenotes",
+                      "description": null,
+                      "categoryId": 7,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 7,
+                      "uri": "/index.php/category/rincones/cenotes/",
+                      "id": "dGVybTo3",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "rincones"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                  },
+                  {
+                    "node": {
+                      "name": "merida",
+                      "parentId": "dGVybTo3",
+                      "slug": "merida",
+                      "description": null,
+                      "categoryId": 8,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 8,
+                      "uri": "/index.php/category/rincones/cenotes/merida/",
+                      "id": "dGVybTo4",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "cenotes"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjg="
+                  },
+                  {
+                    "node": {
+                      "name": "rincones",
+                      "parentId": null,
+                      "slug": "rincones",
+                      "description": null,
+                      "categoryId": 6,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 6,
+                      "uri": "/index.php/category/rincones/",
+                      "id": "dGVybTo2",
+                      "isContentNode": false,
+                      "parent": null
+                    },
+                    "isPrimary": true,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                  }
+                ]
+              },
+              "tags": {
+                "edges": []
+              }
+            }
+          },
+          {
+            "node": {
+              "title": "Cenote corazón paraíso Tulum | Naturaleza con forma de corazón",
+              "excerpt": "<p>El cenote corazón del paraíso ubicado en la Península de Yucatán, es uno de los más populares en esta localidad. Alllí también se encuentran miles de cenotes y es una formación natural muy particular de inigualable belleza. Este cenote en forma de corazón es calificado además como una maravilla geológica, debido a la erosión del [&hellip;]</p>\n",
+              "slug": "cenote-corazon",
+              "date": "2022-11-29T17:12:00",
+              "featuredImage": {
+                "node": {
+                  "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/1.png?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+                }
+              },
+              "seo": {
+                "opengraphModifiedTime": "2022-12-11T21:59:41+00:00",
+                "opengraphPublishedTime": "2022-11-29T17:12:00+00:00",
+                "opengraphPublisher": "https://www.facebook.com/profile.php?id=100087046899240",
+                "opengraphTitle": "Cenote corazón paraíso Tulum | Naturaleza con forma de corazón",
+                "opengraphSiteName": "amd",
+                "opengraphType": "article",
+                "opengraphUrl": "https://andormeda.online/index.php/2022/11/29/cenote-corazon/",
+                "readingTime": 5,
+                "metaDesc": "Cenote Corazón del Paraíso ubicado en Tulum, una increíble maravilla natural. Descubre cómo llegar al cenote con forma de corazón.",
+                "twitterDescription": "Cenote Corazón del Paraíso en Tulum: Un lugar con forma de corazón en la Riviera Maya - Guía para llegar al cenote 2023"
+              },
+              "author": {
+                "node": {
+                  "name": "Sebastian Angel Alejandro",
+                  "firstName": "Sebastian",
+                  "lastName": "Angel Alejandro",
+                  "databaseId": 2,
+                  "email": null,
+                  "seo": {
+                    "social": {
+                      "facebook": "https://www.facebook.com/profile.php?id=100088101817989&mibextid=LQQJ4d",
+                      "instagram": "https://www.instagram.com/seb.astian8823/",
+                      "linkedIn": "sebastianangelalejandro@rinconesmexicanos.mx",
+                      "twitter": "seb.astian8823"
+                    }
+                  },
+                  "avatar": {
+                    "url": "https://andormeda.online/wp-content/uploads/2022/10/Sebastian.png"
+                  },
+                  "description": "Soy un escritor e historiador independiente, originario de México. Licenciado en cine por la escuela de cine de la UNAM. He estado viviendo en Europa durante los últimos 10 años y he estado escribiendo sobre viajes e historia para varias publicaciones. \r\n\r\nActualmente estoy trabajando en un libro sobre la historia del cine mexicano. Lo compagino colaborando como escritor en diferentes blogs sobre cine, cultura y viajes."
+                }
+              },
+              "categories": {
+                "edges": [
+                  {
+                    "node": {
+                      "name": "cenotes",
+                      "parentId": "dGVybTo2",
+                      "slug": "cenotes",
+                      "description": null,
+                      "categoryId": 7,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 7,
+                      "uri": "/index.php/category/rincones/cenotes/",
+                      "id": "dGVybTo3",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "rincones"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                  },
+                  {
+                    "node": {
+                      "name": "rincones",
+                      "parentId": null,
+                      "slug": "rincones",
+                      "description": null,
+                      "categoryId": 6,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 6,
+                      "uri": "/index.php/category/rincones/",
+                      "id": "dGVybTo2",
+                      "isContentNode": false,
+                      "parent": null
+                    },
+                    "isPrimary": true,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                  },
+                  {
+                    "node": {
+                      "name": "tulum",
+                      "parentId": "dGVybTo3",
+                      "slug": "tulum",
+                      "description": null,
+                      "categoryId": 11,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 11,
+                      "uri": "/index.php/category/rincones/cenotes/tulum/",
+                      "id": "dGVybToxMQ==",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "cenotes"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjEx"
+                  }
+                ]
+              },
+              "tags": {
+                "edges": []
+              }
+            }
+          },
+          {
+            "node": {
+              "title": "Cenote Sac Aua: La isla en su interior y otros encantos de Yucatán",
+              "excerpt": "<p>Todas las dolinas tienen algo especial que los caracteriza. En el caso del Cenote Sac Aua, este se distingue entre la gran multitud de cenotes en Yucatán gracias a una pequeña isla que aloja en su interior. Además de esto, cuenta con una particularidad muy llamativa y es que se encuentra alejado de la ruta [&hellip;]</p>\n",
+              "slug": "cenote-sac-aua",
+              "date": "2022-11-22T10:52:45",
+              "featuredImage": {
+                "node": {
+                  "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/Cenote-Choo-ha-Coba-1.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+                }
+              },
+              "seo": {
+                "opengraphModifiedTime": "2022-12-11T09:16:17+00:00",
+                "opengraphPublishedTime": "2022-11-22T10:52:45+00:00",
+                "opengraphPublisher": "https://www.facebook.com/profile.php?id=100087046899240",
+                "opengraphTitle": "Cenote Sac Aua: La isla en su interior y otros encantos de Yucatán",
+                "opengraphSiteName": "amd",
+                "opengraphType": "article",
+                "opengraphUrl": "https://andormeda.online/index.php/2022/11/22/cenote-sac-aua/",
+                "readingTime": 5,
+                "metaDesc": "Cenote Sac Aua: Podrás nadar disfrutar la isla en su interior, rappel y más mucho en esta maravilla en Valladolid Yucatán.",
+                "twitterDescription": ""
+              },
+              "author": {
+                "node": {
+                  "name": "Ana Perez Lopez",
+                  "firstName": "Ana",
+                  "lastName": "Perez Lopez",
+                  "databaseId": 3,
+                  "email": null,
+                  "seo": {
+                    "social": {
+                      "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                      "instagram": "https://www.instagram.com/ana_lopez8827/",
+                      "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                      "twitter": "ana_lopez8827"
+                    }
+                  },
+                  "avatar": {
+                    "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                  },
+                  "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!"
+                }
+              },
+              "categories": {
+                "edges": [
+                  {
+                    "node": {
+                      "name": "cenotes",
+                      "parentId": "dGVybTo2",
+                      "slug": "cenotes",
+                      "description": null,
+                      "categoryId": 7,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 7,
+                      "uri": "/index.php/category/rincones/cenotes/",
+                      "id": "dGVybTo3",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "rincones"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                  },
+                  {
+                    "node": {
+                      "name": "rincones",
+                      "parentId": null,
+                      "slug": "rincones",
+                      "description": null,
+                      "categoryId": 6,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 6,
+                      "uri": "/index.php/category/rincones/",
+                      "id": "dGVybTo2",
+                      "isContentNode": false,
+                      "parent": null
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                  },
+                  {
+                    "node": {
+                      "name": "yucatan",
+                      "parentId": "dGVybTo3",
+                      "slug": "yucatan",
+                      "description": null,
+                      "categoryId": 9,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 9,
+                      "uri": "/index.php/category/rincones/cenotes/yucatan/",
+                      "id": "dGVybTo5",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "cenotes"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjk="
+                  }
+                ]
+              },
+              "tags": {
+                "edges": []
+              }
+            }
+          },
+          {
+            "node": {
+              "title": "Cenote Sac Actun Maya en Tulum, Quintana Roo | Cenotes Sac Actun 2023",
+              "excerpt": "<p>Situado en el noreste de Quintana Roo, Mexico, es uno de los laberintos más largo del mundo, ubicado en la costa caribeña de la Península de Yucatán. Se compone de conductos freáticos lineales de agua dulce que tienen dos formas. La primera se caracteriza por túneles bajos horizontales que forman laberintos paralelos a la costa [&hellip;]</p>\n",
+              "slug": "cenote-sac-actun",
+              "date": "2022-11-18T22:03:02",
+              "featuredImage": {
+                "node": {
+                  "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/vacaciones-divertidas-3.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+                }
+              },
+              "seo": {
+                "opengraphModifiedTime": "2022-12-18T10:54:12+00:00",
+                "opengraphPublishedTime": "2022-11-18T22:03:02+00:00",
+                "opengraphPublisher": "https://www.facebook.com/profile.php?id=100087046899240",
+                "opengraphTitle": "Cenote Sac Actun Maya en Tulum, Quintana Roo | Cenotes Sac Actun 2023",
+                "opengraphSiteName": "amd",
+                "opengraphType": "article",
+                "opengraphUrl": "https://andormeda.online/index.php/2022/11/18/cenote-sac-actun/",
+                "readingTime": 7,
+                "metaDesc": "¿Buscas viajar a los Cenotes Sac Actun en Tulum? ¡Explora en la Riviera maya el impresionante cenote Sac Atun o cueva maya!",
+                "twitterDescription": ""
+              },
+              "author": {
+                "node": {
+                  "name": "Ana Perez Lopez",
+                  "firstName": "Ana",
+                  "lastName": "Perez Lopez",
+                  "databaseId": 3,
+                  "email": null,
+                  "seo": {
+                    "social": {
+                      "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                      "instagram": "https://www.instagram.com/ana_lopez8827/",
+                      "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                      "twitter": "ana_lopez8827"
+                    }
+                  },
+                  "avatar": {
+                    "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                  },
+                  "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!"
+                }
+              },
+              "categories": {
+                "edges": [
+                  {
+                    "node": {
+                      "name": "cenotes",
+                      "parentId": "dGVybTo2",
+                      "slug": "cenotes",
+                      "description": null,
+                      "categoryId": 7,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 7,
+                      "uri": "/index.php/category/rincones/cenotes/",
+                      "id": "dGVybTo3",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "rincones"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                  },
+                  {
+                    "node": {
+                      "name": "rincones",
+                      "parentId": null,
+                      "slug": "rincones",
+                      "description": null,
+                      "categoryId": 6,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 6,
+                      "uri": "/index.php/category/rincones/",
+                      "id": "dGVybTo2",
+                      "isContentNode": false,
+                      "parent": null
+                    },
+                    "isPrimary": true,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                  },
+                  {
+                    "node": {
+                      "name": "tulum",
+                      "parentId": "dGVybTo3",
+                      "slug": "tulum",
+                      "description": null,
+                      "categoryId": 11,
+                      "isTermNode": true,
+                      "isRestricted": false,
+                      "termGroupId": null,
+                      "termTaxonomyId": 11,
+                      "uri": "/index.php/category/rincones/cenotes/tulum/",
+                      "id": "dGVybToxMQ==",
+                      "isContentNode": false,
+                      "parent": {
+                        "node": {
+                          "name": "cenotes"
+                        }
+                      }
+                    },
+                    "isPrimary": false,
+                    "cursor": "YXJyYXljb25uZWN0aW9uOjEx"
+                  }
+                ]
+              },
+              "tags": {
+                "edges": []
+              }
+            }
+          }
+        ]
+      }
+    },
+    "__N_SSG": true
+  },
+  "page": "/cenotes/tulum/[slug]",
+  "query": {
+    "slug": "cenote-dos-ojos"
+  },
+  "buildId": "ouFUk60ZRSLfFIcEGbbSC",
+  "isFallback": false,
+  "gsp": true,
+  "scriptLoader": []
+}

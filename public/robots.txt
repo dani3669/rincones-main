@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://rinconesmexicanos.mx/
+
+# Sitemaps
+Sitemap: https://rinconesmexicanos.mx/sitemap.xml

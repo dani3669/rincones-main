@@ -1,0 +1,322 @@
+[
+  {
+    "originalUrl": "https://rinconesmexicanos.mx",
+    "mirroredUrl": "https://rincones.pages.dev",
+    "slug": "index",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/index.html",
+    "nextDataFile": "recovery/next-data/index.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes",
+    "slug": "cenotes",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes.html",
+    "nextDataFile": "recovery/next-data/cenotes.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/merida",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/merida",
+    "slug": "cenotes__merida",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__merida.html",
+    "nextDataFile": "recovery/next-data/cenotes__merida.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/tulum",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/tulum",
+    "slug": "cenotes__tulum",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__tulum.html",
+    "nextDataFile": "recovery/next-data/cenotes__tulum.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/valladolid",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/valladolid",
+    "slug": "cenotes__valladolid",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__valladolid.html",
+    "nextDataFile": "recovery/next-data/cenotes__valladolid.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/yucatan",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/yucatan",
+    "slug": "cenotes__yucatan",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__yucatan.html",
+    "nextDataFile": "recovery/next-data/cenotes__yucatan.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/policy",
+    "mirroredUrl": "https://rincones.pages.dev/policy",
+    "slug": "policy",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/policy.html",
+    "nextDataFile": "recovery/next-data/policy.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/authors/3",
+    "mirroredUrl": "https://rincones.pages.dev/authors/3",
+    "slug": "authors__3",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/authors__3.html",
+    "nextDataFile": "recovery/next-data/authors__3.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/authors/2",
+    "mirroredUrl": "https://rincones.pages.dev/authors/2",
+    "slug": "authors__2",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/authors__2.html",
+    "nextDataFile": "recovery/next-data/authors__2.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/yucatan/cenote-yaax-ha",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/yucatan/cenote-yaax-ha",
+    "slug": "cenotes__yucatan__cenote-yaax-ha",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__yucatan__cenote-yaax-ha.html",
+    "nextDataFile": "recovery/next-data/cenotes__yucatan__cenote-yaax-ha.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/yucatan/cenote-sac-aua",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/yucatan/cenote-sac-aua",
+    "slug": "cenotes__yucatan__cenote-sac-aua",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__yucatan__cenote-sac-aua.html",
+    "nextDataFile": "recovery/next-data/cenotes__yucatan__cenote-sac-aua.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/yucatan/cenote-san-isidro",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/yucatan/cenote-san-isidro",
+    "slug": "cenotes__yucatan__cenote-san-isidro",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__yucatan__cenote-san-isidro.html",
+    "nextDataFile": "recovery/next-data/cenotes__yucatan__cenote-san-isidro.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/yucatan/caverna-maya",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/yucatan/caverna-maya",
+    "slug": "cenotes__yucatan__caverna-maya",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__yucatan__caverna-maya.html",
+    "nextDataFile": "recovery/next-data/cenotes__yucatan__caverna-maya.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/yucatan/cenote-cocalitos",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/yucatan/cenote-cocalitos",
+    "slug": "cenotes__yucatan__cenote-cocalitos",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__yucatan__cenote-cocalitos.html",
+    "nextDataFile": "recovery/next-data/cenotes__yucatan__cenote-cocalitos.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/yucatan/cenote-ik-kil",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/yucatan/cenote-ik-kil",
+    "slug": "cenotes__yucatan__cenote-ik-kil",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__yucatan__cenote-ik-kil.html",
+    "nextDataFile": "recovery/next-data/cenotes__yucatan__cenote-ik-kil.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/tulum/cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/tulum/cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+    "slug": "cenotes__tulum__cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__tulum__cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan.html",
+    "nextDataFile": "recovery/next-data/cenotes__tulum__cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/tulum/cenote-zacil-ha",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/tulum/cenote-zacil-ha",
+    "slug": "cenotes__tulum__cenote-zacil-ha",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__tulum__cenote-zacil-ha.html",
+    "nextDataFile": "recovery/next-data/cenotes__tulum__cenote-zacil-ha.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/tulum/cenote-manati",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/tulum/cenote-manati",
+    "slug": "cenotes__tulum__cenote-manati",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__tulum__cenote-manati.html",
+    "nextDataFile": "recovery/next-data/cenotes__tulum__cenote-manati.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/tulum/cenote-corazon",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/tulum/cenote-corazon",
+    "slug": "cenotes__tulum__cenote-corazon",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__tulum__cenote-corazon.html",
+    "nextDataFile": "recovery/next-data/cenotes__tulum__cenote-corazon.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/tulum/cenote-sac-actun",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/tulum/cenote-sac-actun",
+    "slug": "cenotes__tulum__cenote-sac-actun",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__tulum__cenote-sac-actun.html",
+    "nextDataFile": "recovery/next-data/cenotes__tulum__cenote-sac-actun.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/tulum/centote-xcaret-cancun",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/tulum/centote-xcaret-cancun",
+    "slug": "cenotes__tulum__centote-xcaret-cancun",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__tulum__centote-xcaret-cancun.html",
+    "nextDataFile": "recovery/next-data/cenotes__tulum__centote-xcaret-cancun.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/tulum/cenote-carwash",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/tulum/cenote-carwash",
+    "slug": "cenotes__tulum__cenote-carwash",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__tulum__cenote-carwash.html",
+    "nextDataFile": "recovery/next-data/cenotes__tulum__cenote-carwash.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/tulum/cenote-dos-ojos",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/tulum/cenote-dos-ojos",
+    "slug": "cenotes__tulum__cenote-dos-ojos",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__tulum__cenote-dos-ojos.html",
+    "nextDataFile": "recovery/next-data/cenotes__tulum__cenote-dos-ojos.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/tulum/cenote-calavera-tulum",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/tulum/cenote-calavera-tulum",
+    "slug": "cenotes__tulum__cenote-calavera-tulum",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__tulum__cenote-calavera-tulum.html",
+    "nextDataFile": "recovery/next-data/cenotes__tulum__cenote-calavera-tulum.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/tulum/cenote-sol-y-luna",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/tulum/cenote-sol-y-luna",
+    "slug": "cenotes__tulum__cenote-sol-y-luna",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__tulum__cenote-sol-y-luna.html",
+    "nextDataFile": "recovery/next-data/cenotes__tulum__cenote-sol-y-luna.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/merida/cenote-yax-kin",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/merida/cenote-yax-kin",
+    "slug": "cenotes__merida__cenote-yax-kin",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__merida__cenote-yax-kin.html",
+    "nextDataFile": "recovery/next-data/cenotes__merida__cenote-yax-kin.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/merida/cenote-choo-ha",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/merida/cenote-choo-ha",
+    "slug": "cenotes__merida__cenote-choo-ha",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__merida__cenote-choo-ha.html",
+    "nextDataFile": "recovery/next-data/cenotes__merida__cenote-choo-ha.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/cenotes/valladolid/cenote-suytun",
+    "mirroredUrl": "https://rincones.pages.dev/cenotes/valladolid/cenote-suytun",
+    "slug": "cenotes__valladolid__cenote-suytun",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/cenotes__valladolid__cenote-suytun.html",
+    "nextDataFile": "recovery/next-data/cenotes__valladolid__cenote-suytun.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/posts/xochimilco-trajineras",
+    "mirroredUrl": "https://rincones.pages.dev/posts/xochimilco-trajineras",
+    "slug": "posts__xochimilco-trajineras",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/posts__xochimilco-trajineras.html",
+    "nextDataFile": "recovery/next-data/posts__xochimilco-trajineras.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/posts/playa-las-tortugas",
+    "mirroredUrl": "https://rincones.pages.dev/posts/playa-las-tortugas",
+    "slug": "posts__playa-las-tortugas",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/posts__playa-las-tortugas.html",
+    "nextDataFile": "recovery/next-data/posts__playa-las-tortugas.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/posts/pueblo-magico-valquirico",
+    "mirroredUrl": "https://rincones.pages.dev/posts/pueblo-magico-valquirico",
+    "slug": "posts__pueblo-magico-valquirico",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/posts__pueblo-magico-valquirico.html",
+    "nextDataFile": "recovery/next-data/posts__pueblo-magico-valquirico.json",
+    "error": null
+  },
+  {
+    "originalUrl": "https://rinconesmexicanos.mx/posts/canon-sumidero-chiapas",
+    "mirroredUrl": "https://rincones.pages.dev/posts/canon-sumidero-chiapas",
+    "slug": "posts__canon-sumidero-chiapas",
+    "ok": true,
+    "status": 200,
+    "htmlFile": "recovery/html/posts__canon-sumidero-chiapas.html",
+    "nextDataFile": "recovery/next-data/posts__canon-sumidero-chiapas.json",
+    "error": null
+  }
+]

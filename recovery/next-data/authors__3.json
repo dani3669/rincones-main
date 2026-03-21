@@ -1,0 +1,1044 @@
+{
+  "props": {
+    "pageProps": {
+      "preview": false,
+      "posts": [
+        {
+          "node": {
+            "title": "Cenote Yaax ha: Una adventura en Tixkokob-Yucatán.",
+            "excerpt": "<p>El cenote Yaax-ha (nombre Maya que significa “verde”) en Yucatán es uno de los más populares. Se trata de un pozo natural con un agujero en el centro superior de su estructura. Está ubicado cerca del municipio de Abalá en México. A lo largo de este espacio natural la profundidad de sus aguas aumenta. Al [&hellip;]</p>\n",
+            "slug": "cenote-yaax-ha",
+            "date": "2022-12-11T00:00:00",
+            "featuredImage": {
+              "node": {
+                "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/3-1.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "cenotes",
+                    "parentId": "dGVybTo2",
+                    "slug": "cenotes",
+                    "description": null,
+                    "categoryId": 7,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 7,
+                    "uri": "/index.php/category/rincones/cenotes/",
+                    "id": "dGVybTo3",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "rincones"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                },
+                {
+                  "node": {
+                    "name": "rincones",
+                    "parentId": null,
+                    "slug": "rincones",
+                    "description": null,
+                    "categoryId": 6,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 6,
+                    "uri": "/index.php/category/rincones/",
+                    "id": "dGVybTo2",
+                    "isContentNode": false,
+                    "parent": null
+                  },
+                  "isPrimary": true,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                },
+                {
+                  "node": {
+                    "name": "yucatan",
+                    "parentId": "dGVybTo3",
+                    "slug": "yucatan",
+                    "description": null,
+                    "categoryId": 9,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 9,
+                    "uri": "/index.php/category/rincones/cenotes/yucatan/",
+                    "id": "dGVybTo5",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "cenotes"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjk="
+                }
+              ]
+            },
+            "author": {
+              "node": {
+                "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!",
+                "name": "Ana Perez Lopez",
+                "firstName": "Ana",
+                "lastName": "Perez Lopez",
+                "databaseId": 3,
+                "email": null,
+                "seo": {
+                  "social": {
+                    "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                    "instagram": "https://www.instagram.com/ana_lopez8827/",
+                    "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                    "twitter": "ana_lopez8827"
+                  }
+                },
+                "avatar": {
+                  "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "title": "Cenote Zacil Ha: Paraíso natural en Tulum | Guia de visita 2023",
+            "excerpt": "<p>Cenote Zacil Ha (Cenote Zazil Ha en maya) ubicado en Tulum es una piscina natural con aguas cristalinas de color verde esmeralda. Este es un destino perfecto si te alojas en Tulum o visitas Cobá. Cenote zacil ha precio, aqui tienes todos los detalles que necestias sabe. Se trata de un cenote abierto poco frecuentado [&hellip;]</p>\n",
+            "slug": "cenote-zacil-ha",
+            "date": "2022-12-09T00:00:00",
+            "featuredImage": {
+              "node": {
+                "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/2.png?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "cenotes",
+                    "parentId": "dGVybTo2",
+                    "slug": "cenotes",
+                    "description": null,
+                    "categoryId": 7,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 7,
+                    "uri": "/index.php/category/rincones/cenotes/",
+                    "id": "dGVybTo3",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "rincones"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                },
+                {
+                  "node": {
+                    "name": "rincones",
+                    "parentId": null,
+                    "slug": "rincones",
+                    "description": null,
+                    "categoryId": 6,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 6,
+                    "uri": "/index.php/category/rincones/",
+                    "id": "dGVybTo2",
+                    "isContentNode": false,
+                    "parent": null
+                  },
+                  "isPrimary": true,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                },
+                {
+                  "node": {
+                    "name": "tulum",
+                    "parentId": "dGVybTo3",
+                    "slug": "tulum",
+                    "description": null,
+                    "categoryId": 11,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 11,
+                    "uri": "/index.php/category/rincones/cenotes/tulum/",
+                    "id": "dGVybToxMQ==",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "cenotes"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjEx"
+                }
+              ]
+            },
+            "author": {
+              "node": {
+                "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!",
+                "name": "Ana Perez Lopez",
+                "firstName": "Ana",
+                "lastName": "Perez Lopez",
+                "databaseId": 3,
+                "email": null,
+                "seo": {
+                  "social": {
+                    "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                    "instagram": "https://www.instagram.com/ana_lopez8827/",
+                    "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                    "twitter": "ana_lopez8827"
+                  }
+                },
+                "avatar": {
+                  "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "title": "Cenote Yax Kin: Un espacio único en Tulum | Yax kin Camping",
+            "excerpt": "<p>El Cenote Yax Kin es un lugar mágico donde es posible relajarse con la familia o amigos en Tulum. Entre los diversos cenotes presentes en la localidad este es uno de los favoritos de los turistas. Esto gracias a que hay escasa presencia de gente. Pues Yax Kin lleva poco tiempo abierto al público. Este [&hellip;]</p>\n",
+            "slug": "cenote-yax-kin",
+            "date": "2022-12-03T10:18:59",
+            "featuredImage": {
+              "node": {
+                "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/Cenote-Zacil-Ha-2.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "cenotes",
+                    "parentId": "dGVybTo2",
+                    "slug": "cenotes",
+                    "description": null,
+                    "categoryId": 7,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 7,
+                    "uri": "/index.php/category/rincones/cenotes/",
+                    "id": "dGVybTo3",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "rincones"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                },
+                {
+                  "node": {
+                    "name": "merida",
+                    "parentId": "dGVybTo3",
+                    "slug": "merida",
+                    "description": null,
+                    "categoryId": 8,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 8,
+                    "uri": "/index.php/category/rincones/cenotes/merida/",
+                    "id": "dGVybTo4",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "cenotes"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjg="
+                },
+                {
+                  "node": {
+                    "name": "rincones",
+                    "parentId": null,
+                    "slug": "rincones",
+                    "description": null,
+                    "categoryId": 6,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 6,
+                    "uri": "/index.php/category/rincones/",
+                    "id": "dGVybTo2",
+                    "isContentNode": false,
+                    "parent": null
+                  },
+                  "isPrimary": true,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                }
+              ]
+            },
+            "author": {
+              "node": {
+                "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!",
+                "name": "Ana Perez Lopez",
+                "firstName": "Ana",
+                "lastName": "Perez Lopez",
+                "databaseId": 3,
+                "email": null,
+                "seo": {
+                  "social": {
+                    "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                    "instagram": "https://www.instagram.com/ana_lopez8827/",
+                    "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                    "twitter": "ana_lopez8827"
+                  }
+                },
+                "avatar": {
+                  "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "title": "Cenote manatí o casa cenote de Tulum: Cómo llegar, nadar y bucear.",
+            "excerpt": "<p>Cenote Manati, es un cenote de Tulum muy popular debido a su agua dulce de manantial con apariencia cristalina, donde los buzos pueden experimentar una haloclina increíble. Las aguas de este son de fácil acceso. Además de solo tener 6 metros de profundidad. Si quieres conocer todos los aspectos relacionados con este lugar, estás en [&hellip;]</p>\n",
+            "slug": "cenote-manati",
+            "date": "2022-12-02T00:00:00",
+            "featuredImage": {
+              "node": {
+                "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/Cenote-Zacil-Ha.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "cenotes",
+                    "parentId": "dGVybTo2",
+                    "slug": "cenotes",
+                    "description": null,
+                    "categoryId": 7,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 7,
+                    "uri": "/index.php/category/rincones/cenotes/",
+                    "id": "dGVybTo3",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "rincones"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                },
+                {
+                  "node": {
+                    "name": "rincones",
+                    "parentId": null,
+                    "slug": "rincones",
+                    "description": null,
+                    "categoryId": 6,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 6,
+                    "uri": "/index.php/category/rincones/",
+                    "id": "dGVybTo2",
+                    "isContentNode": false,
+                    "parent": null
+                  },
+                  "isPrimary": true,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                },
+                {
+                  "node": {
+                    "name": "tulum",
+                    "parentId": "dGVybTo3",
+                    "slug": "tulum",
+                    "description": null,
+                    "categoryId": 11,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 11,
+                    "uri": "/index.php/category/rincones/cenotes/tulum/",
+                    "id": "dGVybToxMQ==",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "cenotes"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjEx"
+                }
+              ]
+            },
+            "author": {
+              "node": {
+                "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!",
+                "name": "Ana Perez Lopez",
+                "firstName": "Ana",
+                "lastName": "Perez Lopez",
+                "databaseId": 3,
+                "email": null,
+                "seo": {
+                  "social": {
+                    "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                    "instagram": "https://www.instagram.com/ana_lopez8827/",
+                    "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                    "twitter": "ana_lopez8827"
+                  }
+                },
+                "avatar": {
+                  "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "title": "Cenote Sac Aua: La isla en su interior y otros encantos de Yucatán",
+            "excerpt": "<p>Todas las dolinas tienen algo especial que los caracteriza. En el caso del Cenote Sac Aua, este se distingue entre la gran multitud de cenotes en Yucatán gracias a una pequeña isla que aloja en su interior. Además de esto, cuenta con una particularidad muy llamativa y es que se encuentra alejado de la ruta [&hellip;]</p>\n",
+            "slug": "cenote-sac-aua",
+            "date": "2022-11-22T10:52:45",
+            "featuredImage": {
+              "node": {
+                "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/Cenote-Choo-ha-Coba-1.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "cenotes",
+                    "parentId": "dGVybTo2",
+                    "slug": "cenotes",
+                    "description": null,
+                    "categoryId": 7,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 7,
+                    "uri": "/index.php/category/rincones/cenotes/",
+                    "id": "dGVybTo3",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "rincones"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                },
+                {
+                  "node": {
+                    "name": "rincones",
+                    "parentId": null,
+                    "slug": "rincones",
+                    "description": null,
+                    "categoryId": 6,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 6,
+                    "uri": "/index.php/category/rincones/",
+                    "id": "dGVybTo2",
+                    "isContentNode": false,
+                    "parent": null
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                },
+                {
+                  "node": {
+                    "name": "yucatan",
+                    "parentId": "dGVybTo3",
+                    "slug": "yucatan",
+                    "description": null,
+                    "categoryId": 9,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 9,
+                    "uri": "/index.php/category/rincones/cenotes/yucatan/",
+                    "id": "dGVybTo5",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "cenotes"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjk="
+                }
+              ]
+            },
+            "author": {
+              "node": {
+                "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!",
+                "name": "Ana Perez Lopez",
+                "firstName": "Ana",
+                "lastName": "Perez Lopez",
+                "databaseId": 3,
+                "email": null,
+                "seo": {
+                  "social": {
+                    "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                    "instagram": "https://www.instagram.com/ana_lopez8827/",
+                    "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                    "twitter": "ana_lopez8827"
+                  }
+                },
+                "avatar": {
+                  "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "title": "Cenote Sac Actun Maya en Tulum, Quintana Roo | Cenotes Sac Actun 2023",
+            "excerpt": "<p>Situado en el noreste de Quintana Roo, Mexico, es uno de los laberintos más largo del mundo, ubicado en la costa caribeña de la Península de Yucatán. Se compone de conductos freáticos lineales de agua dulce que tienen dos formas. La primera se caracteriza por túneles bajos horizontales que forman laberintos paralelos a la costa [&hellip;]</p>\n",
+            "slug": "cenote-sac-actun",
+            "date": "2022-11-18T22:03:02",
+            "featuredImage": {
+              "node": {
+                "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/12/vacaciones-divertidas-3.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "cenotes",
+                    "parentId": "dGVybTo2",
+                    "slug": "cenotes",
+                    "description": null,
+                    "categoryId": 7,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 7,
+                    "uri": "/index.php/category/rincones/cenotes/",
+                    "id": "dGVybTo3",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "rincones"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                },
+                {
+                  "node": {
+                    "name": "rincones",
+                    "parentId": null,
+                    "slug": "rincones",
+                    "description": null,
+                    "categoryId": 6,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 6,
+                    "uri": "/index.php/category/rincones/",
+                    "id": "dGVybTo2",
+                    "isContentNode": false,
+                    "parent": null
+                  },
+                  "isPrimary": true,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                },
+                {
+                  "node": {
+                    "name": "tulum",
+                    "parentId": "dGVybTo3",
+                    "slug": "tulum",
+                    "description": null,
+                    "categoryId": 11,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 11,
+                    "uri": "/index.php/category/rincones/cenotes/tulum/",
+                    "id": "dGVybToxMQ==",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "cenotes"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjEx"
+                }
+              ]
+            },
+            "author": {
+              "node": {
+                "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!",
+                "name": "Ana Perez Lopez",
+                "firstName": "Ana",
+                "lastName": "Perez Lopez",
+                "databaseId": 3,
+                "email": null,
+                "seo": {
+                  "social": {
+                    "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                    "instagram": "https://www.instagram.com/ana_lopez8827/",
+                    "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                    "twitter": "ana_lopez8827"
+                  }
+                },
+                "avatar": {
+                  "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "title": "Cenote Aktun ha o cenote carwash en Tulum: Guía visita car wash",
+            "excerpt": "<p>En México abundan los cenotes, una extraña pero maravillosa formación rocosa con un agujero. En su centro donde encontraremos agua cristalina perfecta para el buceo y el snorkel. El cenote Aktum o cenote car wash es uno de lo más interesantes para disfrutar. Este puede ser un fin de semana de actividades acuáticas sin ir [&hellip;]</p>\n",
+            "slug": "cenote-carwash",
+            "date": "2022-10-29T06:41:17",
+            "featuredImage": {
+              "node": {
+                "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/a-cave-diver-suspended-between-the-bottom-a-thick-2022-03-08-00-23-06-utc.jpeg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "cenotes",
+                    "parentId": "dGVybTo2",
+                    "slug": "cenotes",
+                    "description": null,
+                    "categoryId": 7,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 7,
+                    "uri": "/index.php/category/rincones/cenotes/",
+                    "id": "dGVybTo3",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "rincones"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                },
+                {
+                  "node": {
+                    "name": "rincones",
+                    "parentId": null,
+                    "slug": "rincones",
+                    "description": null,
+                    "categoryId": 6,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 6,
+                    "uri": "/index.php/category/rincones/",
+                    "id": "dGVybTo2",
+                    "isContentNode": false,
+                    "parent": null
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                },
+                {
+                  "node": {
+                    "name": "tulum",
+                    "parentId": "dGVybTo3",
+                    "slug": "tulum",
+                    "description": null,
+                    "categoryId": 11,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 11,
+                    "uri": "/index.php/category/rincones/cenotes/tulum/",
+                    "id": "dGVybToxMQ==",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "cenotes"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjEx"
+                }
+              ]
+            },
+            "author": {
+              "node": {
+                "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!",
+                "name": "Ana Perez Lopez",
+                "firstName": "Ana",
+                "lastName": "Perez Lopez",
+                "databaseId": 3,
+                "email": null,
+                "seo": {
+                  "social": {
+                    "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                    "instagram": "https://www.instagram.com/ana_lopez8827/",
+                    "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                    "twitter": "ana_lopez8827"
+                  }
+                },
+                "avatar": {
+                  "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "title": "Cenote dos ojos: Cenote chido en Tulum👀",
+            "excerpt": "<p>El cenote dos ojos es uno de los principales atractivo de Yucatán. En especial para quienes aman el buceo. La luz y los colores que se logran apreciar desde la profundidad es incomparable. Su nombre se debe, a un pasaje submarino que 400 metros que une a dos cenotes. Este pasaje se asemeja a las [&hellip;]</p>\n",
+            "slug": "cenote-dos-ojos",
+            "date": "2022-10-18T17:03:55",
+            "featuredImage": {
+              "node": {
+                "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/cenote-en-playa-del-carmen-2022-03-13-18-42-32-utc-1.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "belleza",
+                    "parentId": null,
+                    "slug": "belleza",
+                    "description": null,
+                    "categoryId": 2,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 2,
+                    "uri": "/index.php/category/belleza/",
+                    "id": "dGVybToy",
+                    "isContentNode": false,
+                    "parent": null
+                  },
+                  "isPrimary": true,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjI="
+                },
+                {
+                  "node": {
+                    "name": "cenotes",
+                    "parentId": "dGVybTo2",
+                    "slug": "cenotes",
+                    "description": null,
+                    "categoryId": 7,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 7,
+                    "uri": "/index.php/category/rincones/cenotes/",
+                    "id": "dGVybTo3",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "rincones"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                },
+                {
+                  "node": {
+                    "name": "rincones",
+                    "parentId": null,
+                    "slug": "rincones",
+                    "description": null,
+                    "categoryId": 6,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 6,
+                    "uri": "/index.php/category/rincones/",
+                    "id": "dGVybTo2",
+                    "isContentNode": false,
+                    "parent": null
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                },
+                {
+                  "node": {
+                    "name": "tulum",
+                    "parentId": "dGVybTo3",
+                    "slug": "tulum",
+                    "description": null,
+                    "categoryId": 11,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 11,
+                    "uri": "/index.php/category/rincones/cenotes/tulum/",
+                    "id": "dGVybToxMQ==",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "cenotes"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjEx"
+                }
+              ]
+            },
+            "author": {
+              "node": {
+                "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!",
+                "name": "Ana Perez Lopez",
+                "firstName": "Ana",
+                "lastName": "Perez Lopez",
+                "databaseId": 3,
+                "email": null,
+                "seo": {
+                  "social": {
+                    "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                    "instagram": "https://www.instagram.com/ana_lopez8827/",
+                    "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                    "twitter": "ana_lopez8827"
+                  }
+                },
+                "avatar": {
+                  "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "title": "Playa las Tortugas Nayarit: Guía  playa tortugas Mexico 2023🐢",
+            "excerpt": "<p>Playa las tortugas, un lugar para reconfortarte durante las vacaciones. Ubicado a tan solo uno minutos de Platanitos y a una hora del centro de Tepic. Uno de los destinos más populares de México. Se extiende por 16 kilómetros de la Riviera Nayarit. Su nombre se debe a la gran cantidad de tortugas marinas. Estas [&hellip;]</p>\n",
+            "slug": "playa-las-tortugas",
+            "date": "2022-10-17T17:44:45",
+            "featuredImage": {
+              "node": {
+                "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/turtle-2021-12-05-17-29-06-utc.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "rincones",
+                    "parentId": null,
+                    "slug": "rincones",
+                    "description": null,
+                    "categoryId": 6,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 6,
+                    "uri": "/index.php/category/rincones/",
+                    "id": "dGVybTo2",
+                    "isContentNode": false,
+                    "parent": null
+                  },
+                  "isPrimary": true,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                },
+                {
+                  "node": {
+                    "name": "sin",
+                    "parentId": "dGVybTo2",
+                    "slug": "sin",
+                    "description": null,
+                    "categoryId": 12,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 12,
+                    "uri": "/index.php/category/rincones/sin/",
+                    "id": "dGVybToxMg==",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "rincones"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjEy"
+                }
+              ]
+            },
+            "author": {
+              "node": {
+                "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!",
+                "name": "Ana Perez Lopez",
+                "firstName": "Ana",
+                "lastName": "Perez Lopez",
+                "databaseId": 3,
+                "email": null,
+                "seo": {
+                  "social": {
+                    "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                    "instagram": "https://www.instagram.com/ana_lopez8827/",
+                    "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                    "twitter": "ana_lopez8827"
+                  }
+                },
+                "avatar": {
+                  "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                }
+              }
+            }
+          }
+        },
+        {
+          "node": {
+            "title": "Cenote Suytun : Guía de cenotes cerca de Valladolid Yucatán 2023",
+            "excerpt": "<p>Visitar Valladolid, Yucatán y no visitar el cenote Suytun debería considerarse un pecado nacional. Seguramente has visto alguna foto de una caverna con una gran abertura en la parte superior. Donde el entorno nos hace pensar en un viaje al centro de la tierra. ¡Si! Este es el gran cenote Suytun de la península de [&hellip;]</p>\n",
+            "slug": "cenote-suytun",
+            "date": "2022-10-16T15:40:08",
+            "featuredImage": {
+              "node": {
+                "sourceUrl": "https://eeriiccehce.exactdn.com/wp-content/uploads/2022/10/Untitled-copy-2-e1665934485350.jpg?strip=all&lossy=1&quality=60&webp=60&avif=40&sharp=1&ssl=1"
+              }
+            },
+            "categories": {
+              "edges": [
+                {
+                  "node": {
+                    "name": "cenotes",
+                    "parentId": "dGVybTo2",
+                    "slug": "cenotes",
+                    "description": null,
+                    "categoryId": 7,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 7,
+                    "uri": "/index.php/category/rincones/cenotes/",
+                    "id": "dGVybTo3",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "rincones"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjc="
+                },
+                {
+                  "node": {
+                    "name": "rincones",
+                    "parentId": null,
+                    "slug": "rincones",
+                    "description": null,
+                    "categoryId": 6,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 6,
+                    "uri": "/index.php/category/rincones/",
+                    "id": "dGVybTo2",
+                    "isContentNode": false,
+                    "parent": null
+                  },
+                  "isPrimary": true,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjY="
+                },
+                {
+                  "node": {
+                    "name": "valladolid",
+                    "parentId": "dGVybTo3",
+                    "slug": "valladolid",
+                    "description": null,
+                    "categoryId": 10,
+                    "isTermNode": true,
+                    "isRestricted": false,
+                    "termGroupId": null,
+                    "termTaxonomyId": 10,
+                    "uri": "/index.php/category/rincones/cenotes/valladolid/",
+                    "id": "dGVybToxMA==",
+                    "isContentNode": false,
+                    "parent": {
+                      "node": {
+                        "name": "cenotes"
+                      }
+                    }
+                  },
+                  "isPrimary": false,
+                  "cursor": "YXJyYXljb25uZWN0aW9uOjEw"
+                }
+              ]
+            },
+            "author": {
+              "node": {
+                "description": "Soy una viajera apasionada y me encanta explorar nuevas culturas y países. Como mexicana encuentro México como uno de mis lugares favoritos en el mundo. Me encanta la comida, la música, la gente nuestra cultura e historia. Me gusta escribir acerca de mi hermoso país en mis ratos libres ¡También soy una gran fanática del tequila!",
+                "name": "Ana Perez Lopez",
+                "firstName": "Ana",
+                "lastName": "Perez Lopez",
+                "databaseId": 3,
+                "email": null,
+                "seo": {
+                  "social": {
+                    "facebook": "https://www.facebook.com/profile.php?id=100087663895095",
+                    "instagram": "https://www.instagram.com/ana_lopez8827/",
+                    "linkedIn": "anaperezlopez@rinconesmexicanos.mx",
+                    "twitter": "ana_lopez8827"
+                  }
+                },
+                "avatar": {
+                  "url": "https://andormeda.online/wp-content/uploads/2022/10/cropped-Screenshot-at-Oct-16-17-07-08.jpg"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "__N_SSG": true
+  },
+  "page": "/authors/[slug]",
+  "query": {
+    "slug": "3"
+  },
+  "buildId": "ouFUk60ZRSLfFIcEGbbSC",
+  "isFallback": false,
+  "gsp": true,
+  "scriptLoader": []
+}
