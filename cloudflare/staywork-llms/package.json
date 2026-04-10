@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Deploy with: npm install && npx wrangler deploy",
+  "devDependencies": {
+    "wrangler": "^4.76.0"
+  }
+}

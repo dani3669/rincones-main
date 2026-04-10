@@ -1,0 +1,50 @@
+{
+  "airport-transportation-cdmx": {
+    "sha256": "458fb3eafee865475ef0cba55ae2782beb1243ac70ad903559b4cfa06ad3c51b",
+    "updatedAt": "2026-03-25T11:38:13.138Z"
+  },
+  "coffee-shops-remote-work": {
+    "sha256": "6441d373543f9c3ab7343fd890fdd473f6be804d75322c1f0ac1a504f0ea855d",
+    "updatedAt": "2026-03-28T14:59:38.645Z"
+  },
+  "cdmx-world-cup-2026-what-to-expect": {
+    "sha256": "d5af61106f90759708a1cdee6242dedae5296716e597b14916b9c8a3fbb04581",
+    "updatedAt": "2026-03-25T11:38:13.138Z"
+  },
+  "uber-vs-didi-cdmx": {
+    "sha256": "b810d35ee2935733bb4d386ddd17a28687400053001d536d55160d48d9dc0806",
+    "updatedAt": "2026-03-25T11:38:13.138Z"
+  },
+  "why-teotihuacan-is-underrated": {
+    "sha256": "0c0e8d207bfa44b50f26084305b94b4fceb14499c8f435d77d0af9173c95166f",
+    "updatedAt": "2026-03-25T11:38:13.138Z"
+  },
+  "day-of-the-dead-2026-mexico-book-early-world-cup": {
+    "sha256": "0bfb2df252d979aeccb1f1a4fcd08c3e7ec63f60ec9662810bfb3b92db5fb237",
+    "updatedAt": "2026-03-25T13:43:54.240Z"
+  },
+  "cost-of-living-mexico-city-digital-nomads-2026": {
+    "sha256": "533b1bbc49b6da271b7d6db1b2e9adaa19069f97a8589cdd0245fb8fa8ef6259",
+    "updatedAt": "2026-03-25T11:57:30.773Z"
+  },
+  "roma-norte-vs-polanco-work-stay": {
+    "sha256": "e318824bd5f7ff59b4091819056ffda2fdc681dc35afb92c1bfa8763f827dd6f",
+    "updatedAt": "2026-03-25T17:51:21.130Z"
+  },
+  "polanco-vs-condesa-vs-roma-norte": {
+    "sha256": "bc9da17185f11958656922a577c7a04a026610f31e951d6aa22a56e3736da883",
+    "updatedAt": "2026-03-28T14:59:43.607Z"
+  },
+  "coffee-shops-remote-work-roma-sur": {
+    "sha256": "a26f39ec86d889e249dbeccf9a3dab5e4f56fab1f67573f8ae02a168918b1cc9",
+    "updatedAt": "2026-03-28T14:59:33.518Z"
+  },
+  "curp-rfc-foreigners-mexico-2026": {
+    "sha256": "4617a4f7a84453321432a1eeb2b20b121ea9e93deba2b4d8c661248ef224030f",
+    "updatedAt": "2026-04-10T09:47:48.325Z"
+  },
+  "mexico-digital-nomad-tax-crackdown-2026": {
+    "sha256": "fd0c1c410b274387228dfd1a5efdeab3ec43a7770077a9a1ced678730c0a12bf",
+    "updatedAt": "2026-04-10T09:55:30.724Z"
+  }
+}

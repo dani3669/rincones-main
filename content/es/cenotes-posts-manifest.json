@@ -1,0 +1,90 @@
+{
+  "cenote-ik-kil": {
+    "mdPath": "content/es/cenotes/yucatan/cenote-ik-kil.md",
+    "title": "Cenote Ik-Kil: Mejor cenote cerca de Cancún — Yucatán 2026",
+    "excerpt": "Guía 2026 del Cenote Ik-Kil cerca de Chichén Itzá y Valladolid: cómo llegar, precios, horarios, qué hacer y reglas de conservación en la Riviera Maya y Yucatán.",
+    "categorySlug": "yucatan",
+    "categoryLabel": "Yucatán",
+    "extraTagSlugs": [
+      "yucatan",
+      "cenotes",
+      "chichen-itza",
+      "valladolid",
+      "naturaleza",
+      "cenote-ik-kil"
+    ]
+  },
+  "cenote-san-isidro": {
+    "mdPath": "content/es/cenotes/yucatan/cenote-san-isidro.md",
+    "title": "Cenote San Isidro en Homún 2026: la mini Riviera Maya de Yucatán (guía, precios y cómo llegar)",
+    "excerpt": "Guía completa del cenote San Isidro en Homún, Yucatán. Precios 2026, horarios, cómo llegar desde Mérida, piscinas, cabañas, cenote natural y cenote Caliskutz. Todo lo que necesitas para planear tu visita.",
+    "categorySlug": "yucatan",
+    "categoryLabel": "Yucatán",
+    "extraTagSlugs": [
+      "homun",
+      "merida",
+      "cenotes-yucatan",
+      "familia",
+      "piscinas",
+      "cabanas",
+      "cenote-san-isidro"
+    ]
+  },
+  "guia-cenotes-merida": {
+    "mdPath": "content/es/cenotes/merida.md",
+    "title": "Los mejores cenotes cerca de Mérida, Yucatán",
+    "excerpt": "Guía de los cenotes más bonitos cerca de Mérida, Yucatán: abiertos, semiabiertos y de caverna. Tips, precios y cómo llegar.",
+    "categorySlug": "merida",
+    "categoryLabel": "Mérida",
+    "extraTagSlugs": [
+      "merida",
+      "yucatan",
+      "cenotes",
+      "naturaleza",
+      "guia"
+    ]
+  },
+  "guia-cenotes-valladolid": {
+    "mdPath": "content/es/cenotes/valladolid.md",
+    "title": "Los mejores cenotes en Valladolid, Yucatán",
+    "excerpt": "Descubre los cenotes más impresionantes en Valladolid: guía con cenotes cercanos, precios, horarios y cómo llegar desde Mérida o Cancún.",
+    "categorySlug": "valladolid",
+    "categoryLabel": "Valladolid",
+    "extraTagSlugs": [
+      "valladolid",
+      "yucatan",
+      "cenotes",
+      "naturaleza",
+      "guia"
+    ]
+  },
+  "cenote-sol-y-luna": {
+    "mdPath": "content/es/cenotes/cenote-sol-y-luna.md",
+    "title": "Cenote Sol y Luna: guía para visitarlo (ubicación, precios y tips)",
+    "excerpt": "Todo lo que necesitas para visitar el Cenote Sol y Luna: ubicación, precios, horarios y consejos prácticos desde Mérida o Valladolid.",
+    "categorySlug": "tulum",
+    "categoryLabel": "Tulum",
+    "extraTagSlugs": [
+      "cenotes",
+      "yucatan",
+      "naturaleza",
+      "tulum",
+      "cenote-sol-y-luna"
+    ]
+  },
+  "cenote-dos-ojos": {
+    "mdPath": "content/es/cenotes/tulum/cenote-dos-ojos.md",
+    "title": "Cenote Dos Ojos, Tulum 2026: Guía completa para visitarlo",
+    "excerpt": "Guía 2026 del Cenote Dos Ojos (Parque Dos Ojos): qué es, cómo llegar por la 307, precios estimados, snorkel y buceo en cueva, mejores horarios, qué llevar y preguntas frecuentes.",
+    "categorySlug": "tulum",
+    "categoryLabel": "Tulum",
+    "extraTagSlugs": [
+      "cenotes",
+      "yucatan",
+      "naturaleza",
+      "tulum",
+      "riviera-maya",
+      "cenote-dos-ojos"
+    ]
+  }
+}

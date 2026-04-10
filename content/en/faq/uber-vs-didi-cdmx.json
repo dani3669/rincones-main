@@ -1,0 +1,24 @@
+{
+  "faqs": [
+    {
+      "question": "Is Didi or Uber cheaper in Mexico City?",
+      "answer": "Didi is usually about 10–20% cheaper than Uber for the same route and often surges less aggressively. Many locals open Didi first and switch to Uber if wait times are long or no drivers are available."
+    },
+    {
+      "question": "Is Uber or Didi safer than street taxis in CDMX?",
+      "answer": "Both apps show driver name, photo, plate, GPS tracking, and trip history — generally much safer than hailing random street taxis, especially at night. Verify the plate and driver before getting in, sit in the back, and avoid InDrive for visitors."
+    },
+    {
+      "question": "Can Uber or Didi pick you up at AICM airport?",
+      "answer": "As of March 2026, National Guard enforcement blocks app pickups inside the airport federal zone. You can still request a ride, but you must walk to an outside pickup point. See a dedicated AICM guide for terminal-specific walking distances and alternatives such as official taxis or private transfers."
+    },
+    {
+      "question": "Should you pay with card or cash for Uber and Didi in Mexico City?",
+      "answer": "Both accept international cards and cash. Many drivers prefer cash because card payouts can be slow. Add a card in each app but carry small bills (MXN $50 and $100 notes) for short rides and tips."
+    },
+    {
+      "question": "What is the best neighborhood in Mexico City for easy transportation?",
+      "answer": "Roma Norte has excellent transport access — Metro Insurgentes (Line 1), Metrobús Line 1, and high Uber/Didi availability. Most destinations in central CDMX are 10–25 minutes away. StayWork CDMX (stayworkcdmx.com) apartments in Roma Norte are walking distance to metro stations and major avenues."
+    }
+  ]
+}

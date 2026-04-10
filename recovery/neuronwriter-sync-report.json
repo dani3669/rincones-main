@@ -1,0 +1,961 @@
+{
+  "generatedAt": "2026-03-21T14:11:40.729Z",
+  "wordpressApiUrl": "https://srv1514560.hstgr.cloud/graphql/",
+  "totals": {
+    "neuronRows": 146,
+    "wpPosts": 23,
+    "matched": 31,
+    "missing": 115
+  },
+  "missing": [
+    {
+      "keyword": "cenotes yucatan",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenotes en yucatan",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenotes en puerto morelos",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenotes en merida",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote zapote",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "ruta de los cenotes en puerto morelos",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "mayapán",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "sambulá",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "gran cenote",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote agua dulce",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote samula",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "isla las marietas",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "isla queretaro cabañas",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "isla marietas",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "isla cocinas",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "isla lobos veracruz",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "isla maldivas",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cancun a islas mujeres",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "como llegar isla contoy",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenotes dzitnup",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "holbox hotel las nubes",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "holbox viaje",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "holbox hotel todo incluido",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "holbox ferry",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "playa del carmen departamentos renta",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "playa del carmen hoteles baratos",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "playa del carmen la quinta avenida",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "playa del carmen maps",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "playa del carmen hoteles",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "isla mujeres snorkel",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "isla mujeres golf cart rental",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "isla mujeres punta sur",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "ferry a isla mujeres",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cozumel vuelos",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cozumel vs isla mujeres",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cozumel explorean",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cozumel precio ferry",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cozumel restaurantes",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cozumel playa el cielo",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cozumel el cielo",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "quintana roo cancun",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cozumel es una isla",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cancun zona hotelera mapa",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cancun huracan",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenotes en cancun",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenotes by tulum",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "hoteles en valladolid yucatan",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "valladolid en mexico",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenotes en valladolid",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenotes en mérida",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote cristalino",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenotes de homun",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "ruta de los cenotes",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote san ignacio",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote palomitas",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote chukum",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote xkeken",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote hubiku",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote escondido",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote cuzama",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "xochimilco embarcadero",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "pachuca balnearios",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "hoteles en aguascalientes",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "hoteles en queretaro",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "hoteles en merida",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "hoteles en huatulco",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "hoteles en san miguel de allende",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "hoteles en guanajuato",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "balnearios en hidalgo",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "hoteles en puebla",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "hoteles en veracruz",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "hoteles con jacuzzi cdmx",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "holbox playa",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "san cristóbal de las casas",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "todos santos los cabos",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cabaña en valle de bravo",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "laguna del carpintero",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "hoteles en tulum",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote de la gruta ateno",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote uxpanapa",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote san lorenzo oxman",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote sagrado",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote santa cruz",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote popol vuh",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote oxman",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote saamal",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote mexico",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote kankirixche",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote la noria",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote el pit",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote mayan blue",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote kin ha",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote jardin del eden",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote valladolid",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote tsukan",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote siete bocas",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote tulum",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote selva maya",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote tankah",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote xcajum",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenotes cancun",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote verde lucero",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote yokdzonot",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote xcanche",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote chaak tun",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote cristal",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote azul bacalar",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote bacalar",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote abierto",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote angelita",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote azul tulum",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote azul cancun",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote azul",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote azul playa del carmen",
+      "targetUrl": "",
+      "targetSlug": ""
+    },
+    {
+      "keyword": "cenote kin ha",
+      "targetUrl": "https://menteurbana.mx/cenote-kin-ha/",
+      "targetSlug": "cenote-kin-ha"
+    }
+  ],
+  "matches": [
+    {
+      "keyword": "cenotes en tulum",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cenote Taak Bi Ha o Cenote Tak Be Ha | Cenotes en Tulum Yucatán",
+        "slug": "cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+        "uri": "/?p=29",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cenote Taak Bi Ha o Cenote Tak Be Ha | Cenotes en Tulum Yucatán",
+        "slug": "cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+        "uri": "/?p=29",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "casa cenote",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-manati",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cenote manatí o casa cenote de Tulum: Cómo llegar, nadar y bucear.",
+        "slug": "cenote-manati",
+        "uri": "/?p=25",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote chac mool",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/caverna-maya",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/caverna-maya",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Ven a bucear al cenote maya cenote chac mool: Playa del carmen",
+        "slug": "caverna-maya",
+        "uri": "/?p=17",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "chiapas",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/canon-sumidero-chiapas",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cañón sumidero de Chiapas 2023! 🗻 (Parque nacional)",
+        "slug": "canon-sumidero-chiapas",
+        "uri": "/?p=10",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "xcaret en cancún",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/centote-xcaret-cancun",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/centote-xcaret-cancun",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Parque Xcaret en Cancún: Un tour inolvidable por esta atracción turística mexicana",
+        "slug": "centote-xcaret-cancun",
+        "uri": "/?p=20",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "xochimilco trajineras",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/xochimilco-trajineras",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/xochimilco-trajineras",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Xochimilco trajineras, precios y descuento 2023",
+        "slug": "xochimilco-trajineras",
+        "uri": "/?p=16",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "pueblo magico valquirico",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/pueblo-magico-valquirico",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/pueblo-magico-valquirico",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Pueblo magico valquirico o Val’quirico: en tlaxcala (Pueblo mediaval)",
+        "slug": "pueblo-magico-valquirico",
+        "uri": "/?p=12",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "playa las tortugas",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/playa-las-tortugas",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/playa-las-tortugas",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Playa las Tortugas Nayarit: Guía  playa tortugas Mexico 2023🐢",
+        "slug": "playa-las-tortugas",
+        "uri": "/?p=14",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cañon del sumidero",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/canon-sumidero-chiapas",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/canon-sumidero-chiapas",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Cañón sumidero de Chiapas 2023! 🗻 (Parque nacional)",
+        "slug": "canon-sumidero-chiapas",
+        "uri": "/?p=10",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote yaax ha",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-yaax-ha",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cenote Yaax ha: Una adventura en Tixkokob-Yucatán.",
+        "slug": "cenote-yaax-ha",
+        "uri": "/?p=28",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote aktun ha",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-carwash",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-carwash",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Cenote Aktun ha o cenote carwash en Tulum: Guía visita car wash",
+        "slug": "cenote-carwash",
+        "uri": "/?p=19",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote sac actun",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-sac-actun",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cenote Sac Actun Maya en Tulum, Quintana Roo | Cenotes Sac Actun 2023",
+        "slug": "cenote-sac-actun",
+        "uri": "/?p=21",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote sac aua",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-sac-aua",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-sac-aua",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Cenote Sac Aua: La isla en su interior y otros encantos de Yucatán",
+        "slug": "cenote-sac-aua",
+        "uri": "/?p=22",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote san isidro",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-san-isidro",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-san-isidro",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Cenote San Isidro en Homún Yucatán: Guía de viajes Turismo y Mapa",
+        "slug": "cenote-san-isidro",
+        "uri": "/?p=18",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote ik kil",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-ik-kil",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "▷🥇Cenote Ik-kil (Mejor cenote Cancun) – Yucatan 2023 ! 🐠",
+        "slug": "cenote-ik-kil",
+        "uri": "/?p=7",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote manati",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-manati",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cenote manatí o casa cenote de Tulum: Cómo llegar, nadar y bucear.",
+        "slug": "cenote-manati",
+        "uri": "/?p=25",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote taak bi ha",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cenote Taak Bi Ha o Cenote Tak Be Ha | Cenotes en Tulum Yucatán",
+        "slug": "cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+        "uri": "/?p=29",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote sol y luna",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-cocalitos",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-cocalitos",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "▷Guia del cenote cocalitos de Bacalar 2023! 🤿🦩🌊",
+        "slug": "cenote-cocalitos",
+        "uri": "/?p=9",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote suytun",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-suytun",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-suytun",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Cenote Suytun : Guía de cenotes cerca de Valladolid Yucatán 2023",
+        "slug": "cenote-suytun",
+        "uri": "/?p=13",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote tak be ha",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cenote Taak Bi Ha o Cenote Tak Be Ha | Cenotes en Tulum Yucatán",
+        "slug": "cenote-taak-bi-ha-o-cenote-tak-be-ha-cenotes-en-tulum-yucatan",
+        "uri": "/?p=29",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote yax kin",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-manati/posts/cenote-yax-kin",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-yax-kin",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Cenote Yax Kin: Un espacio único en Tulum | Yax kin Camping",
+        "slug": "cenote-yax-kin",
+        "uri": "/?p=26",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote zaci",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-zacil-ha",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cenote Zacil Ha: Paraíso natural en Tulum | Guia de visita 2023",
+        "slug": "cenote-zacil-ha",
+        "uri": "/?p=27",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote zacil ha",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-zacil-ha",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cenote Zacil Ha: Paraíso natural en Tulum | Guia de visita 2023",
+        "slug": "cenote-zacil-ha",
+        "uri": "/?p=27",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote choo ha",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-choo-ha",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-choo-ha",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Cenote Choo Ha Cobá 2023: Todo lo que debes saber para visitarlo",
+        "slug": "cenote-choo-ha",
+        "uri": "/?p=24",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote calavera",
+      "targetUrl": "",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-calavera-tulum",
+      "matchedBy": "fuzzy-title",
+      "wp": {
+        "title": "Cenote Calavera Tulum: Mejor cenote para bucear 💀🤿!",
+        "slug": "cenote-calavera-tulum",
+        "uri": "/?p=11",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote corazón",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-corazon",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-corazon",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Cenote corazón paraíso Tulum | Naturaleza con forma de corazón",
+        "slug": "cenote-corazon",
+        "uri": "/?p=23",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote calavera tulum",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-calavera-tulum",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-calavera-tulum",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Cenote Calavera Tulum: Mejor cenote para bucear 💀🤿!",
+        "slug": "cenote-calavera-tulum",
+        "uri": "/?p=11",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote cocalitos",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-cocalitos/",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-cocalitos",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "▷Guia del cenote cocalitos de Bacalar 2023! 🤿🦩🌊",
+        "slug": "cenote-cocalitos",
+        "uri": "/?p=9",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote 2 ojos",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-dos-ojos",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-dos-ojos",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "Cenote dos ojos: Cenote chido en Tulum👀",
+        "slug": "cenote-dos-ojos",
+        "uri": "/?p=15",
+        "status": "publish"
+      }
+    },
+    {
+      "keyword": "cenote ik-kil",
+      "targetUrl": "https://rinconesmexicanos.mx/posts/cenote-ik-kil",
+      "suggestedTargetUrl": "https://rinconesmexicanos.mx/posts/cenote-ik-kil",
+      "matchedBy": "target-slug",
+      "wp": {
+        "title": "▷🥇Cenote Ik-kil (Mejor cenote Cancun) – Yucatan 2023 ! 🐠",
+        "slug": "cenote-ik-kil",
+        "uri": "/?p=7",
+        "status": "publish"
+      }
+    }
+  ]
+}

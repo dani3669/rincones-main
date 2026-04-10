@@ -1,0 +1,123 @@
+<!--
+  StayWork CDMX — fragmentos SEO para la home custom de Lodgify
+  No se sirve desde rinconesmexicanos.mx: es referencia para pegar en el editor Lodgify.
+  Última actualización: headings, subtítulo hero, JSON-LD (LodgingBusiness + FAQPage), footer.
+-->
+
+<!-- CAMBIO 1: H1 -->
+<h1>Digital Nomad<br><em>Apartments</em> in<br><span class="s3-gold">Mexico City</span></h1>
+
+<!-- CAMBIO 2: Subtítulo hero -->
+<p class="s3-hero-sub">Furnished apartments and private rooms in Roma Norte and Narvarte. Built for digital nomads, remote workers, and medical professionals. Fast Wi-Fi, dedicated workspace, rooftop pool. Book direct for the best rates.</p>
+
+<!-- CAMBIO 3: H2 Listings -->
+<h2 class="s3-sec-title">Furnished apartments in<br>Roma Norte & Narvarte</h2>
+
+<!-- CAMBIO 4: H2 Reviews -->
+<h2 class="s3-sec-title">What 280+ guests say<br>about our apartments</h2>
+
+<!-- CAMBIO 5: H2 Neighborhoods -->
+<h2 class="s3-sec-title">Where to stay in<br>Mexico City</h2>
+
+<!-- CAMBIO 6: H2 CTA final -->
+<h2>Book your <em>Mexico City</em><br>apartment direct</h2>
+
+<!--
+  CAMBIO 7: Colocar ambos scripts justo ANTES del cierre </div> del contenedor .sw3
+  (antes del último </div> que cierra .sw3).
+-->
+<!-- Schema SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "StayWork CDMX",
+  "description": "Furnished apartments for digital nomads and remote workers in Roma Norte and Narvarte, Mexico City. Fast Wi-Fi, dedicated workspace, rooftop pool.",
+  "url": "https://stayworkcdmx.com",
+  "image": "https://l.icdbcdn.com/oh/63841469-7665-45ea-8985-4c6ca01443a5.jpg?w=900",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Mexico City",
+    "addressRegion": "CDMX",
+    "addressCountry": "MX"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.67",
+    "reviewCount": "280",
+    "bestRating": "5"
+  },
+  "amenityFeature": [
+    {"@type": "LocationFeatureSpecification", "name": "Free Wi-Fi", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Rooftop Pool", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Self Check-in", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Dedicated Workspace", "value": true}
+  ]
+}
+</script>
+
+<!-- FAQ Schema - Rich Results in Google -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What are check-in and check-out times?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check-in is at 4:00 PM and check-out is at 10:00 AM across all properties."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer long-term stay discounts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We offer special rates for stays longer than 30 days. Contact us at info@stayworkcdmx.com for a custom quote."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Wi-Fi fast enough for video calls and remote work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All properties have reliable, high-speed Wi-Fi. Our Roma Norte loft is specifically designed for remote workers with a full desk setup and 27 inch QHD monitor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does self check-in work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "All properties offer self check-in. You will receive detailed access instructions before your arrival date."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I book directly without Airbnb?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, and we encourage it. Booking directly means better rates, more flexibility, and a more personal experience."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are pets allowed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pets are not allowed at any of our properties."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- CAMBIO 8: Footer links -->
+<div class="s3-foot-links">
+    <a href="#s3-listings">Listings</a>
+    <a href="mailto:info@stayworkcdmx.com">Contact</a>
+    <a href="https://rinconesmexicanos.mx/en" title="CDMX Guides for Digital Nomads">CDMX Guides</a>
+    <a href="https://stayworkcdmx.com/en/blog">Blog</a>
+</div>

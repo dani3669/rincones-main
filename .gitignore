@@ -1,0 +1,14 @@
+.next/
+.env
+.env.local
+.env.*.local
+node_modules/
+out/
+# Ephemeral copies for the second next build pass (see scripts/stage-sitemaps-into-public.mjs)
+public/sitemap.xml
+public/sitemap-0.xml
+public/news-sitemap.xml
+public/robots.txt
+dist/.wrangler-home/
+.wrangler-home/
+*.tsbuildinfo

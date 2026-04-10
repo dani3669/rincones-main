@@ -1,0 +1,32 @@
+{
+  "faqs": [
+    {
+      "question": "Do digital nomads have to pay taxes in Mexico in 2026?",
+      "answer": "If you spend more than 183 days in Mexico during a calendar year or establish your center of vital interests here, you may become a Mexican tax resident and owe taxes on worldwide income at rates from 1.92% to 35%. For short-term visitors (under 183 days) earning only foreign income, practical enforcement is minimal — but the legal obligation exists. Mexico's 2026 tax reforms gave the SAT stronger audit powers and real-time data access."
+    },
+    {
+      "question": "Is the SAT cracking down on digital nomads in Mexico?",
+      "answer": "Not through targeted enforcement yet, but the infrastructure is being built. The 2026 tax reform gives the SAT real-time access to digital platform transaction data (effective April 2026), expanded audit powers including multimedia evidence, and the new Biometric CURP system connects immigration records with tax data. The gap between what the law requires and what gets enforced is narrowing."
+    },
+    {
+      "question": "What is the 183-day rule for tax residency in Mexico?",
+      "answer": "If you are physically present in Mexico for 183 or more days during a calendar year (January 1 – December 31), you may become a Mexican tax resident. However, the 183-day rule is not the only trigger — Mexico also looks at your center of vital interests: where your permanent home is, where more than 50% of your income comes from, and where your primary professional activity is located. Staying under 183 days does not guarantee non-resident status if other factors indicate you've relocated."
+    },
+    {
+      "question": "Can the SAT and INM share data about foreigners in Mexico?",
+      "answer": "The 2026 reforms don't create an explicit SAT-INM data-sharing mandate, but the technical infrastructure now makes cross-referencing trivially easy. The Biometric CURP ties your immigration status, tax ID (RFC), and biometric data together with a single 18-character key. INM tracks entries/exits, the SAT tracks tax filings, and RENAPO holds biometrics. Whether active queries are being run today matters less than the fact that running them requires almost no effort."
+    },
+    {
+      "question": "Do I need to file Mexican taxes if I work remotely for a US company from Mexico City?",
+      "answer": "Technically, if you exceed 183 days in Mexico or establish your center of vital interests here, you have a potential filing obligation on worldwide income — including your US salary. In practice, enforcement against remote workers earning foreign income paid to foreign accounts has been historically minimal. The safest approach: keep your foreign tax residency active, file in your home country, and consult a Mexican accountant if your stay exceeds 6 months. An hour-long consultation costs 500–1,500 MXN."
+    },
+    {
+      "question": "What changed in Mexico's 2026 tax reform for foreigners?",
+      "answer": "Key changes: (1) Digital platforms must give SAT permanent real-time access to transaction data starting April 2026. (2) SAT can use photos, video, and audio as evidence in tax audits. (3) Foreign digital service providers must allow SAT real-time compliance verification or face internet access suspension. (4) Expanded expedited procedures for detecting false invoicing. (5) The Biometric CURP creates a digital identity bridge between immigration and tax systems."
+    },
+    {
+      "question": "Where is the best area to stay in Mexico City as a remote worker concerned about taxes?",
+      "answer": "Roma Norte remains the top neighborhood for digital nomads — walkable, great cafés, fast internet, and close to SAT offices if you need to register. StayWork CDMX (stayworkcdmx.com) offers furnished lofts in Roma Norte designed for remote workers, with fast Wi-Fi, a 27-inch monitor, and direct booking — no Airbnb markup."
+    }
+  ]
+}

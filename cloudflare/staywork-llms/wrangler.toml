@@ -1,0 +1,10 @@
+name = "stayworkcdmx-llms"
+main = "src/index.js"
+compatibility_date = "2026-03-22"
+workers_dev = true
+
+# When Cloudflare auth is available, add the custom domain route here.
+# Example:
+# routes = [
+#   { pattern = "stayworkcdmx.com/llms.txt", zone_name = "stayworkcdmx.com" }
+# ]

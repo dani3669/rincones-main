@@ -1,0 +1,39 @@
+# EN guide markdown: minimum size (catch accidental wipes) + hash ledger vs repo (dry-run).
+name: EN guides
+
+on:
+  pull_request:
+    paths:
+      - 'content/en/**'
+      - 'lib/en-guide-faq-schema.ts'
+      - 'pages/en/**'
+      - 'scripts/publish-en-guide.mjs'
+      - 'scripts/verify-en-guide-markdown.mjs'
+      - '.github/workflows/en-guides.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'content/en/**'
+      - 'lib/en-guide-faq-schema.ts'
+      - 'pages/en/**'
+      - 'scripts/publish-en-guide.mjs'
+      - 'scripts/verify-en-guide-markdown.mjs'
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - run: npm ci
+
+      - name: Minimum markdown size (anti-wipe)
+        run: npm run verify:en-markdown
+
+      - name: Dry-run publish hash diff (no WordPress)
+        run: node scripts/publish-en-guide.mjs --dry-run --all

@@ -1,0 +1,17 @@
+# Sitemaps: no forzar Content-Type aquí — si el archivo no está en el deploy, Pages
+# devuelve 404 HTML y estos headers hacían que el cuerpo pareciera XML en el navegador.
+
+/llms.txt
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: all
+  Access-Control-Allow-Origin: *
+
+/llms-full.txt
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: all
+  Access-Control-Allow-Origin: *
+
+/staywork-llms.txt
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: all
+  Access-Control-Allow-Origin: *

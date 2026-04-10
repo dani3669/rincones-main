@@ -1,0 +1,62 @@
+{
+  "private": true,
+  "browserslist": {
+    "production": [
+      "chrome >= 111",
+      "edge >= 111",
+      "firefox >= 111",
+      "safari >= 16.4",
+      "ios_saf >= 16.4"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next",
+    "build": "node scripts/clean-staged-sitemaps.mjs && next build && node scripts/generate-news-sitemap.mjs && next-sitemap && node scripts/append-news-to-sitemap-index.mjs && node scripts/stage-sitemaps-into-public.mjs && next build && node scripts/finalize-sitemap-output.mjs && node scripts/verify-sitemaps.mjs",
+    "start": "next start",
+    "lint": "next lint",
+    "cf:pages:sync": "node scripts/sync-cloudflare-pages-settings.mjs",
+    "cf:pages:sync:dry": "node scripts/sync-cloudflare-pages-settings.mjs --dry-run",
+    "cf:pages:sync:site-url": "SITE_URL=https://rinconesmexicanos.mx node scripts/sync-cloudflare-pages-settings.mjs --from-dotenv",
+    "wp:publish-en": "node scripts/publish-en-guide.mjs",
+    "wp:publish-en:dry": "node scripts/publish-en-guide.mjs --dry-run --all",
+    "verify:en-markdown": "node scripts/verify-en-guide-markdown.mjs",
+    "wp:reassign-daniel": "node scripts/wp-reassign-post-authors.mjs",
+    "wp:publish-es": "node scripts/publish-es-post.mjs",
+    "wp:publish-es-all": "node scripts/publish-es-post.mjs --all",
+    "wp:unsplash": "node scripts/unsplash-embed-to-post.mjs",
+    "audit:manifest-wp": "node scripts/audit-manifest-vs-wp.mjs",
+    "verify:wp-images": "node scripts/verify-wp-images.mjs"
+  },
+  "dependencies": {
+    "classnames": "^2.3.1",
+    "date-fns": "^2.30.0",
+    "html-react-parser": "^5.2.17",
+    "next": "^16.2.1",
+    "next-seo": "^7.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-social-icons": "^6.25.0",
+    "react-social-media-embed": "^2.5.18",
+    "react-twitter-embed": "^4.0.4",
+    "sitemap": "^7.1.3",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "autoprefixer": "10.4.27",
+    "marked": "^15.0.7",
+    "next-sitemap": "^4.2.3",
+    "postcss": "8.5.8",
+    "tailwindcss": "^3.4.19"
+  }
+}

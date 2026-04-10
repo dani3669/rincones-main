@@ -1,0 +1,49 @@
+# rinconesmexicanos.mx — 301 Redirects for Backlink Preservation
+# Based on Ahrefs backlink audit — March 21, 2026
+
+# PRIORITY 0 — English hub: old /posts/* URLs → /en/{section}/{slug} (must be before /posts catch-all)
+/posts/airport-transportation-cdmx    /en/cdmx-nomad/airport-transportation-cdmx    301
+/posts/airport-transportation-cdmx/   /en/cdmx-nomad/airport-transportation-cdmx    301
+/posts/coffee-shops-remote-work       /en/roma-norte/coffee-shops-remote-work       301
+/posts/coffee-shops-remote-work/      /en/roma-norte/coffee-shops-remote-work       301
+/posts/cdmx-world-cup-2026-what-to-expect    /en/cdmx-nomad/cdmx-world-cup-2026-what-to-expect    301
+/posts/cdmx-world-cup-2026-what-to-expect/   /en/cdmx-nomad/cdmx-world-cup-2026-what-to-expect    301
+/posts/uber-vs-didi-cdmx    /en/cdmx-nomad/uber-vs-didi-cdmx    301
+/posts/uber-vs-didi-cdmx/   /en/cdmx-nomad/uber-vs-didi-cdmx    301
+/posts/why-teotihuacan-is-underrated    /en/cdmx-nomad/why-teotihuacan-is-underrated    301
+/posts/why-teotihuacan-is-underrated/   /en/cdmx-nomad/why-teotihuacan-is-underrated    301
+
+# PRIORITY 1 — Cañón del Sumidero: legacy /posts/* → canonical /es/cenotes/canon-sumidero-chiapas
+/posts/canon-sumidero-chiapas    /es/cenotes/canon-sumidero-chiapas    301
+/posts/canon-sumidero-chiapas/   /es/cenotes/canon-sumidero-chiapas    301
+
+# PRIORITY 2 — DR 38 (Pueblos Mexico) + DR 33 (Playas Mexico)
+/cenotes/merida     /es/cenotes/merida    301
+/cenotes/merida/    /es/cenotes/merida    301
+
+# PRIORITY 3 — DR 13 (Turismo Mexplora)
+/cenotes/valladolid     /es/cenotes/valladolid    301
+/cenotes/valladolid/    /es/cenotes/valladolid    301
+
+# PRIORITY 4 — DR 54 (Protospiel South)
+/posts/cenote-sol-y-luna    /es/cenotes/cenote-sol-y-luna    301
+/posts/cenote-sol-y-luna/   /es/cenotes/cenote-sol-y-luna    301
+
+# CATCH-ALL: Old /cenotes/* → new /es/cenotes/*
+/cenotes/*    /es/cenotes/:splat    301
+
+# CATCH-ALL: Old /posts/* → /es/ hub
+/posts/*    /es/:splat    301
+
+# OLD WORDPRESS PATTERNS
+/playas/*              /es/playas/:splat          301
+/pueblos-magicos/*     /es/pueblos-magicos/:splat  301
+/category/*            /es/                        301
+/tag/*                 /es/                        301
+/wp-content/*          /                           301
+/wp-admin              /                           301
+/wp-login.php          /                           301
+/xmlrpc.php            /                           301
+/feed                  /                           301
+/feed/                 /                           301
+/?p=*                  /                           301

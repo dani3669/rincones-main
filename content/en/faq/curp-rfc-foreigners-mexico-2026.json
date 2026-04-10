@@ -1,0 +1,28 @@
+{
+  "faqs": [
+    {
+      "question": "Do I need a CURP and RFC as a foreigner in Mexico in 2026?",
+      "answer": "It depends on your visa and plans. Short-term tourists (1–5 months on FMM) don't need either. Long-term residents who want a bank account, notarized lease, or property need both. Anyone doing business in Mexico needs both plus the correct visa type. Since February 2026, the traditional paper CURP is obsolete — you must get the new Biometric CURP (plastic card with fingerprints and iris scan) for any official procedure."
+    },
+    {
+      "question": "What is the difference between CURP and RFC in Mexico?",
+      "answer": "CURP (Clave Única de Registro de Población) is Mexico's universal identity number — like a Social Security Number. RFC (Registro Federal de Contribuyentes) is your tax ID issued by the SAT. You always need CURP before RFC. CURP identifies who you are; RFC identifies your tax status. Both are 18-character codes, and your RFC is derived from your CURP."
+    },
+    {
+      "question": "How do I get the new Biometric CURP as a foreigner?",
+      "answer": "Book an in-person appointment at a RENAPO module (in CDMX: citas.renapo.gob.mx/citas/). Bring your passport, Mexican residency card, old CURP if you have one, proof of address under 3 months old, and an active email. A technician will scan your fingerprints, take a facial photo, perform an iris scan, and capture your digital signature. You receive a plastic card on the spot. The process takes 20–30 minutes."
+    },
+    {
+      "question": "Can I get an RFC on a tourist visa in Mexico?",
+      "answer": "No. You must hold a Temporary Resident, Permanent Resident, or Humanitarian Visitor card to obtain an RFC. A tourist permit (FMM) is not sufficient. If you're a digital nomad on a tourist visa staying under 6 months, you don't need an RFC — use international bank cards like Wise or Schwab instead."
+    },
+    {
+      "question": "What is the difference between a Limited RFC and a Business RFC in Mexico?",
+      "answer": "A Limited RFC is for residents without a work permit — it lets you open bank accounts and own property but you cannot issue invoices (CFDI) or work for Mexican companies. A Business RFC is for residents with a work permit — it allows invoicing, running a business, hiring employees, and full tax participation. Your visa type determines which one you get."
+    },
+    {
+      "question": "Where should I stay in Mexico City while handling CURP and RFC paperwork?",
+      "answer": "Roma Norte is ideal — it's central, walkable, and close to both INM (Tlatelolco) and SAT offices. StayWork CDMX (stayworkcdmx.com) offers furnished apartments in Roma Norte with fast Wi-Fi, a dedicated workspace, and monthly discounts — perfect for the weeks of bureaucracy involved in getting your residency documents sorted."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "_comment": "Queue of article ideas for automated daily publishing. Remove from queue after publishing.",
+  "queue": [
+    {
+      "slug": "best-coworking-spaces-roma-norte-2026",
+      "section": "roma-norte",
+      "topic": "Best coworking spaces in Roma Norte for digital nomads (2026). Pricing, Wi-Fi speed, day passes, monthly memberships. Compare Selina, WeWork, Homework, independents.",
+      "priority": "high"
+    },
+    {
+      "slug": "mexico-city-safety-guide-digital-nomads-2026",
+      "section": "cdmx-nomad",
+      "topic": "Honest safety guide for CDMX. Neighborhoods ranked by safety, scams to avoid, transport safety, what 280+ guests have experienced. Data-driven, not fear-based.",
+      "priority": "high"
+    },
+    {
+      "slug": "world-cup-2026-mexico-city-nomad-survival-guide",
+      "section": "cdmx-nomad",
+      "topic": "World Cup 2026 in CDMX: what nomads need to know. Match schedule, price surges, construction chaos, best areas to stay, booking windows, public transport changes.",
+      "priority": "high"
+    },
+    {
+      "slug": "narvarte-guide-digital-nomads-2026",
+      "section": "cdmx-nomad",
+      "topic": "Narvarte: Roma Norte's quieter, cheaper neighbor. Why more nomads are moving south. Cafés, safety, rent comparison, walkability, local vibe. StayWork has a property here.",
+      "priority": "high"
+    },
+    {
+      "slug": "mexico-city-internet-speed-guide-nomads",
+      "section": "cdmx-nomad",
+      "topic": "Internet in CDMX for remote workers: ISPs, average speeds by neighborhood, mobile data (Telcel vs AT&T), eSIM options, backup plans for Zoom calls.",
+      "priority": "medium"
+    },
+    {
+      "slug": "best-gyms-roma-norte-condesa-2026",
+      "section": "roma-norte",
+      "topic": "Best gyms in Roma Norte and Condesa for nomads. Day passes, monthly rates, equipment, CrossFit, yoga, climbing. Google Maps ratings.",
+      "priority": "medium"
+    },
+    {
+      "slug": "mexico-city-health-insurance-digital-nomads",
+      "section": "cdmx-nomad",
+      "topic": "Health insurance and healthcare for nomads in CDMX. IMSS, private hospitals, pharmacies, SafetyWing vs local insurance, costs of common procedures.",
+      "priority": "medium"
+    },
+    {
+      "slug": "condesa-vs-roma-norte-vs-narvarte-rent-2026",
+      "section": "cdmx-nomad",
+      "topic": "Rent comparison: Condesa vs Roma Norte vs Narvarte for nomads in 2026. Actual prices, lease types, furnished vs unfurnished, Airbnb vs direct.",
+      "priority": "medium"
+    },
+    {
+      "slug": "best-tacos-roma-norte-guide",
+      "section": "roma-norte",
+      "topic": "Best tacos in Roma Norte — a local's guide. Street tacos, sit-down taquerias, late night spots. Prices, Google ratings, what to order.",
+      "priority": "medium"
+    },
+    {
+      "slug": "mexico-city-to-oaxaca-digital-nomad-guide",
+      "section": "cdmx-nomad",
+      "topic": "CDMX to Oaxaca: the nomad's weekend escape. Flights vs bus, costs, best areas to stay, coworking in Oaxaca, mezcal culture, when to go.",
+      "priority": "low"
+    },
+    {
+      "slug": "mexico-banking-apps-foreigners-wise-nu-2026",
+      "section": "cdmx-nomad",
+      "topic": "Best banking apps for foreigners in Mexico 2026. Wise, Nu (Nubank), Klar, Mercado Pago, Rappi Pay. Which ones work without RFC, which need residency.",
+      "priority": "high"
+    },
+    {
+      "slug": "learning-spanish-mexico-city-nomads",
+      "section": "cdmx-nomad",
+      "topic": "Learning Spanish in CDMX as a nomad. Best schools, private tutors, apps that work, language exchange meetups, costs, how much you really need.",
+      "priority": "low"
+    }
+  ]
+}

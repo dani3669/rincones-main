@@ -1,0 +1,32 @@
+{
+  "faqs": [
+    {
+      "question": "Does Mexico have a digital nomad visa?",
+      "answer": "No. As of 2026, Mexico has no dedicated digital nomad or remote worker visa. Most nomads enter on a tourist entry (up to 180 days) or apply for a Temporary Resident visa at a Mexican consulate before arriving."
+    },
+    {
+      "question": "How many days can I stay in Mexico as a tourist?",
+      "answer": "Up to 180 days per entry, granted at the port of entry. You must ask — immigration officers set the number and may grant less if you don't request the maximum. Say '180 días, por favor' when handing over your passport."
+    },
+    {
+      "question": "How much income do I need for a Mexico Temporary Resident visa?",
+      "answer": "Approximately 300 times the daily UMA value per month, sustained over the past six months. In 2026 that works out to roughly 36,000–37,500 MXN/month (≈ 1,800–1,900 USD). Alternatively, savings of around 5,000 times the daily UMA (≈ 30,000–31,000 USD) qualify. Thresholds update each February — confirm with the consulate where you apply."
+    },
+    {
+      "question": "Can I apply for Temporary Residency while already inside Mexico?",
+      "answer": "No. You must apply at a Mexican consulate outside Mexico and receive a visa sticker before you arrive. There is no change-of-status process from a tourist entry to Temporary Resident while inside the country."
+    },
+    {
+      "question": "Can I open a Mexican bank account as a digital nomad?",
+      "answer": "With a Temporary Resident card (and the CURP number it comes with), yes — standard banks like BBVA and Santander will open an account. On a tourist entry, it's much harder. Klar and Nu (Nubank) are the two most accessible options for people without residency."
+    },
+    {
+      "question": "Can I legally work in Mexico on a Temporary Resident visa?",
+      "answer": "Not for Mexican employers or clients — the economic-solvency-based Temporary Resident visa does not include work authorization. Receiving income from foreign employers or clients while living in Mexico is a gray zone that the vast majority of digital nomads in CDMX operate in without issue."
+    },
+    {
+      "question": "Where should I stay in Mexico City while sorting out my visa and residency?",
+      "answer": "Roma Norte is the best base — it's central, walkable to INM offices, close to SAT for RFC registration, and has the highest density of cafés and coworking spaces for remote workers. StayWork CDMX (stayworkcdmx.com) offers furnished lofts in Roma Norte with fast Wi-Fi, a dedicated workspace, and monthly discounts. Book direct for lower rates than Airbnb."
+    }
+  ]
+}
