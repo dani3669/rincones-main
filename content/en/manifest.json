@@ -214,5 +214,23 @@
       "rfc",
       "audit"
     ]
+  },
+  "narvarte-stay-guide": {
+    "section": "cdmx-nomad",
+    "title": "Narvarte Mexico City: The Best-Value Neighborhood for Long Stays",
+    "excerpt": "A practical Narvarte Mexico City guide for long stays: rent, Centro Médico Siglo XXI access, food halls, transit, remote work, plus practical safety tips.",
+    "extraTagSlugs": [
+      "narvarte",
+      "mexico-city",
+      "cdmx",
+      "digital-nomad",
+      "long-stay",
+      "remote-work",
+      "centro-medico-siglo-xxi",
+      "food-halls",
+      "transportation",
+      "safety",
+      "where-to-stay"
+    ]
   }
 }
