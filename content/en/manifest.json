@@ -214,5 +214,25 @@
       "rfc",
       "audit"
     ]
+  },
+  "cdmx-digital-nomad-guide": {
+    "section": "cdmx-nomad",
+    "title": "CDMX Digital Nomad Guide: Best Neighborhoods, Real Costs, Visas, Safety, and Wi-Fi",
+    "excerpt": "A practical CDMX digital nomad guide to Roma, Condesa, Narvarte, and Polanco, with real costs, visas, safety, weather, Wi-Fi, and local transport tips.",
+    "extraTagSlugs": [
+      "digital-nomad",
+      "mexico-city",
+      "cdmx",
+      "roma-norte",
+      "condesa",
+      "narvarte",
+      "polanco",
+      "cost-of-living",
+      "visa",
+      "safety",
+      "remote-work",
+      "wifi",
+      "neighborhoods"
+    ]
   }
 }
