@@ -29,3 +29,18 @@
 - **Semana 4**: revisar GA4 + reservas con UTM → decidir si los $300/mes de ads van a las landing pages
 
 **MÉTRICA CLAVE**: 1 reserva directa atribuible/mes vía rincones = éxito rotundo.
+
+## PROPUESTA DEL DUEÑO (Dani, 2026-08-04 noche) — OVERRIDE
+
+**"Un sitio de noticias sobre turismo en México."**
+
+Análisis de Hermes (a favor, con matices):
+1. **La infraestructura YA es de noticias**: el repo tiene news-sitemap.xml, schema NewsArticle para guías, generate-news-sitemap.mjs y el Discover desaprovechado. Un sitio de noticias usa la arquitectura que ya está construida — no es un pivot desde cero, es ACTIVAR lo que existe.
+2. **La flota de agentes = redacción infinita**: la cadencia de noticias (2-5 piezas/día) que mata a un humano solo, la produce la flota (RSS reales + curaduría + redacción). Es el modelo "quemar tokens creando" aplicado a contenido fresco.
+3. **Sigue el embudo**: noticia de turismo ("nuevo vuelo directo a CDMX", "temporada en Tulum") + CTA suave → StayWork / afiliados. Noticias que VENDEN.
+4. **Discover/News = el canal natural** de un news-site: el news-sitemap fresco alimenta Google News/Discover — tráfico nuevo sin backlinks.
+5. **Regla de oro (no negociable)**: NOTICIAS REALES CON FUENTE. La flota jamás inventa hechos — curaduría de fuentes reales (RSS de SECTUR, aerolíneas, destinos, prensa) + verificación. El sitio de noticias de un operador serio se construye sobre credibilidad.
+
+Modelo híbrido recomendado: **noticias (fresco, Discover) + guías (SEO, embudo)**. La noticia trae el visitante nuevo; la guía lo convierte en huésped.
+
+EJECUCIÓN (preparada): news desk con blogwatcher (RSS de fuentes de turismo MX) → agente redacta digest/noticias con fuentes → publica (cadencia diaria). Listo para activar cuando Dani confirme.
