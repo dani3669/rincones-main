@@ -25,7 +25,7 @@ export default function NewsArticle({ post }: Props) {
         canonicalUrl={url}
         ogTitle={post.title}
         description={post.description}
-        ogImage={undefined}
+        ogImage={post.featuredImage}
         publishedIso={publishedIso}
         modifiedIso={publishedIso}
         authorName="Rincones Mexicanos"
@@ -56,6 +56,25 @@ export default function NewsArticle({ post }: Props) {
               {post.date}
             </time>
           </div>
+
+          {post.featuredImage && (
+            <figure className="mb-8">
+              <img
+                src={post.featuredImage}
+                alt={`${post.title} — ilustración`}
+                width={1024}
+                height={1024}
+                loading="eager"
+                className="aspect-video w-full rounded-2xl border border-stone-200 object-cover"
+              />
+              {post.imageIsAi && (
+                <figcaption className="mt-2 text-xs text-stone-400">
+                  Imagen ilustrativa generada con IA — no es fotografía del
+                  evento.
+                </figcaption>
+              )}
+            </figure>
+          )}
 
           {post.sourceUrl && (
             <div className="mb-8 rounded-xl border border-stone-200 bg-stone-50/80 p-4 text-sm leading-6 text-stone-600">

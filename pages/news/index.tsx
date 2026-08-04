@@ -46,6 +46,16 @@ export default function NewsIndex({ posts }: Props) {
                 aria-label={`Leer noticia: ${post.title}`}
               />
               <div className="relative z-[2] pointer-events-none p-2">
+                {post.featuredImage && (
+                  <img
+                    src={post.featuredImage}
+                    alt={`${post.title} — ilustración`}
+                    width={1024}
+                    height={1024}
+                    loading="lazy"
+                    className="mb-3 aspect-video w-full rounded-2xl border border-stone-200 object-cover"
+                  />
+                )}
                 <div className="flex flex-wrap items-center gap-2 text-sm text-stone-500">
                   <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-700">
                     {NEWS_TAG_LABEL[post.tag] || 'Noticias'}

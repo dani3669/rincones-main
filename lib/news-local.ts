@@ -25,6 +25,10 @@ export type NewsPost = {
   tag: NewsTag
   /** HTML del cuerpo (markdown renderizado con marked). */
   contentHtml: string
+  /** Hero generado (public/images/news/<slug>.jpg) — ilustración IA, no foto. */
+  featuredImage?: string
+  /** true si la imagen es una ilustración generada (transparencia editorial). */
+  imageIsAi: boolean
 }
 
 function newsDir(): string {
@@ -67,6 +71,8 @@ export function getNewsPosts(): NewsPost[] {
     if (!meta?.title) continue
     try {
       const md = fs.readFileSync(path.join(newsDir(), file), 'utf8')
+      const heroPath = path.join(process.cwd(), 'public', 'images', 'news', `${slug}.jpg`)
+      const hasHero = fs.existsSync(heroPath)
       posts.push({
         slug,
         title: meta.title,
@@ -76,6 +82,8 @@ export function getNewsPosts(): NewsPost[] {
         sourceName: meta.sourceName || '',
         tag: (meta.tag as NewsTag) || 'destinos',
         contentHtml: marked.parse(md, { async: false }) as string,
+        featuredImage: hasHero ? `/images/news/${slug}.jpg` : undefined,
+        imageIsAi: hasHero,
       })
     } catch {
       // archivo roto: se omite, no tumba el build
