@@ -103,11 +103,28 @@ export async function fetchAPI(query = '', { variables }: Record<string, any> = 
   }
 
   // WPGraphQL Plugin must be enabled (manual redirects: see wp-graphql-fetch.ts)
-  const res = await fetchWpGraphql(
-    graphqlPostUrl,
-    { headers, body },
-    { stickyApiOrigin }
-  )
+  let res: Response
+  try {
+    res = await fetchWpGraphql(
+      graphqlPostUrl,
+      { headers, body },
+      { stickyApiOrigin }
+    )
+  } catch (err) {
+    // Local-first: si WordPress está caído/inaccesible, el build continúa con
+    // contenido local (content/news + content/en + manifest). Las páginas que
+    // solo dependen de WP quedan vacías (los consumidores usan `?.nodes || []`).
+    // OJO: fetchAPI devuelve `json.data` SIN envolver — la forma vacía debe ser
+    // equivalente a `{ posts: {...}, categories: {...} }`, no `{ data: {...} }`.
+    console.warn(
+      `[api] WordPress inaccesible (${String(err).slice(0, 120)}). Build local-first.`
+    )
+    return {
+      posts: { edges: [], nodes: [] },
+      categories: { edges: [], nodes: [] },
+      users: { edges: [], nodes: [] },
+    } as never
+  }
 
   if (!res.ok) {
     const hint =
@@ -358,8 +375,8 @@ export async function getAllPostFromACategory(categoryName: string) {
     }
   `)
   const key = String(categoryName || '').toLowerCase()
-  const res = data?.posts.edges.filter((c) => {
-    const match = c.node.categories.edges.filter((e) => {
+  const res = (data?.posts?.edges || []).filter((c) => {
+    const match = (c.node.categories?.edges || []).filter((e) => {
       const slug = String(e.node.slug || '').toLowerCase()
       // WP suele tener nombre "Yucatán" pero slug "yucatan"; la URL /es/cenotes/yucatan/ debe coincidir con el slug.
       return slug === key
@@ -401,8 +418,8 @@ export async function getAllPostWithoutACategory() {
       }
     }
   `)
-  const res = data?.posts.edges.filter(c => { 
-      const res = c.node.categories.edges.filter(c => {
+  const res = (data?.posts?.edges || []).filter(c => { 
+      const res = (c.node.categories?.edges || []).filter(c => {
       return c.node.name === "sin"
     })
     return res.length > 0

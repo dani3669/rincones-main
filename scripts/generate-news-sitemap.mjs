@@ -161,7 +161,7 @@ async function main() {
     }
   }
 
-  let json
+  let json = null
   try {
     const res = await fetchWpGraphql(
       apiUrl,
@@ -180,18 +180,16 @@ async function main() {
     }
     json = JSON.parse(text)
   } catch (e) {
-    console.error('[news-sitemap] Fetch failed:', e)
-    writeNewsSitemapFile(outFile, EMPTY_NEWS_URLSET, 'empty after fetch error')
-    process.exit(1)
+    // Local-first: WP caído no bloquea — el sitemap lleva las noticias locales.
+    console.error('[news-sitemap] Fetch failed (WP caído, continúa con local):', e)
   }
 
-  if (json.errors?.length) {
+  if (json?.errors?.length) {
     console.error('[news-sitemap] GraphQL errors:', json.errors)
-    writeNewsSitemapFile(outFile, EMPTY_NEWS_URLSET, 'empty after GraphQL errors')
-    process.exit(1)
+    json = null
   }
 
-  const nodes = json.data?.posts?.nodes || []
+  const nodes = json?.data?.posts?.nodes || []
   const now = Date.now()
   const windowMs = maxAgeDaysMs(env)
   const cutoff = now - windowMs
@@ -225,6 +223,37 @@ async function main() {
       <news:title>${title}</news:title>
     </news:news>
   </url>`)
+  }
+
+  // Noticias locales (content/news + manifest.json) — la máquina de noticias.
+  // Siempre se incluyen, aunque el WP esté caído (local-first).
+  try {
+    const fs = await import('fs')
+    const path = await import('path')
+    const __dirname2 = path.dirname(fileURLToPath(import.meta.url))
+    const newsDir = path.join(__dirname2, '..', 'content', 'news')
+    const manifest = JSON.parse(
+      fs.readFileSync(path.join(newsDir, 'manifest.json'), 'utf8')
+    )
+    for (const [slug, meta] of Object.entries(manifest)) {
+      if (!meta?.title || !meta?.date) continue
+      const loc = `${SITE_URL}/news/${slug}`
+      const pubDate = toNewsDate(meta.date)
+      urls.push(`  <url>
+    <loc>${escapeXml(loc)}</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Rincones Mexicanos</news:name>
+        <news:language>es</news:language>
+      </news:publication>
+      <news:publication_date>${escapeXml(pubDate)}</news:publication_date>
+      <news:title>${escapeXml(meta.title)}</news:title>
+    </news:news>
+  </url>`)
+    }
+    console.log(`[news-sitemap] +${urls.length} URLs (incluye noticias locales)`)
+  } catch {
+    // sin content/news o manifest roto: no bloquea el sitemap
   }
 
   const body = `<?xml version="1.0" encoding="UTF-8"?>

@@ -1,0 +1,11 @@
+{
+  "_comment": "Metadatos de noticias locales. La máquina de noticias (automation/news-post.ts) añade aquí cada publicación. Cuerpo del post en <slug>.md (markdown, sin frontmatter). Regla de oro: noticia real con sourceUrl verificada — nunca inventar.",
+  "sargazo-tulum-temporada-2026": {
+    "title": "Sargazo en Tulum: temporadas de hasta 5 meses y la duda de operar solo sin alga",
+    "date": "2026-08-04",
+    "description": "El sargazo se extiende hasta cinco meses en el Caribe mexicano y reduce la llegada de turistas. En Tulum analizan operar solo en meses sin alga, según la AMAV.",
+    "sourceUrl": "https://oem.com.mx/elsoldemexico/finanzas/sargazo-en-quintana-roo-ahuyenta-a-turistas-en-tulum-analizan-solo-operar-en-meses-que-no-hay-alga-31430744",
+    "sourceName": "El Sol de México — \"Sargazo en Quintana Roo ahuyenta a turistas: en Tulum analizan solo operar en meses que no hay alga\" (4 ago 2026)",
+    "tag": "destinos"
+  }
+}

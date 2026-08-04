@@ -66,6 +66,9 @@ export default function SiteNav() {
                 <Link href="/en/roma-sur/" className="transition hover:text-slate-900">
                   Roma Sur
                 </Link>
+                <Link href="/news" className="transition hover:text-slate-900">
+                  News
+                </Link>
                 <Link href="/es/cenotes" className="transition hover:text-slate-900">
                   Cenotes (ES)
                 </Link>
@@ -83,6 +86,9 @@ export default function SiteNav() {
                 </Link>
                 <Link href="/en/" className="transition hover:text-slate-900">
                   Guías EN
+                </Link>
+                <Link href="/news" className="transition hover:text-slate-900">
+                  Noticias
                 </Link>
               </>
             )}
